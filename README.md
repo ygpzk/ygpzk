@@ -63,28 +63,28 @@ qui c’è tutto il codice dei miei siti, dalla prima bozza alla produzione: htm
 <sub>i due commit più recenti, da tutti i repository e da tutti i rami. si leggono così: <code>!</code> modificato · <code>+</code> aggiunto · <code>−</code> rimosso.</sub>
 
 <!-- commit:inizio -->
-### ①&nbsp; podcast con titolo, banner SVG animato e voto ogni 6 ore
+### ①&nbsp; il riquadro Adesso non finge «in diretta» col pc fermo
 
-✨ **novità** in `pzkko.it` · [AP](https://github.com/ygpzk/AP) su `albertopecchini.it` · 27 nov 2026, 22:20 · [`7a7e510`](https://github.com/ygpzk/AP/commit/7a7e5109c1a88016d3a7181aa8e4ac11189b778c)
+🔧 **riparazione** in `pzkko.it` · [AP](https://github.com/ygpzk/AP) su `albertopecchini.it` · 29 nov 2026, 03:48 · [`ea32279`](https://github.com/ygpzk/AP/commit/ea32279d1c61ec7dc6d52e03258ca54f158751c3)
 
-> **i file:** <b>5</b> modificati &nbsp;·&nbsp; **le righe:** <b>+470</b> in più, <b>−257</b> in meno
+> **i file:** <b>2</b> modificati &nbsp;·&nbsp; **le righe:** <b>+5</b> in più, <b>−0</b> in meno
 
 ```diff
 @@ pzkko.it/ @@
-! README.md  +19 −12
-! public/assets/  (4 file modificati)
+! design/adesso-vivo.md  +1 −0
+! src/site.css  +4 −0
 ```
 
-### ②&nbsp; podcast con titolo, banner SVG animato e voto ogni 6 ore
+### ②&nbsp; il riquadro Adesso non finge «in diretta» col pc fermo
 
-✨ **novità** in `pzkko.it` · [AP](https://github.com/ygpzk/AP) su `main` · 27 nov 2026, 22:20 · [`c2f8923`](https://github.com/ygpzk/AP/commit/c2f8923f605830013b1800d7b87b994fb9e712d7)
+🔧 **riparazione** in `pzkko.it` · [AP](https://github.com/ygpzk/AP) su `main` · 29 nov 2026, 03:48 · [`9f409f7`](https://github.com/ygpzk/AP/commit/9f409f7c41fbff3627daa46038e87efa58165dc3)
 
-> **i file:** <b>5</b> modificati &nbsp;·&nbsp; **le righe:** <b>+470</b> in più, <b>−257</b> in meno
+> **i file:** <b>2</b> modificati &nbsp;·&nbsp; **le righe:** <b>+5</b> in più, <b>−0</b> in meno
 
 ```diff
 @@ pzkko.it/ @@
-! README.md  +19 −12
-! public/assets/  (4 file modificati)
+! design/adesso-vivo.md  +1 −0
+! src/site.css  +4 −0
 ```
 <!-- commit:fine -->
 
@@ -93,14 +93,14 @@ qui c’è tutto il codice dei miei siti, dalla prima bozza alla produzione: htm
 ## ✦ novità
 
 <!-- novita:inizio -->
-**negli ultimi 7 giorni** 102 commit, soprattutto su `pzkko.it` (42), `tt` (13), `ig` (8), `dariodonelli` (7).
+**negli ultimi 7 giorni** 108 commit, soprattutto su `pzkko.it` (46), `tt` (13), `ig` (8), `direttaos` (7).
 
+- **29 nov** · **pzkko.it** — catture vere per tutte le schede, community e chat rifatte · [AP↗](https://github.com/ygpzk/AP/commit/fcb6ba24aa36cdf9aefaedbd3620fb3a7a512178)
+- **29 nov** · **pzkko.it** — catture vere per tutte le schede, community e chat rifatte · [AP↗](https://github.com/ygpzk/AP/commit/9917b0d1f90602b524b0990ee659dd72ebdaa3db)
 - **27 nov** · **pzkko.it** — podcast con titolo, banner SVG animato e voto ogni 6 ore · [AP↗](https://github.com/ygpzk/AP/commit/7a7e5109c1a88016d3a7181aa8e4ac11189b778c)
 - **27 nov** · **pzkko.it** — podcast con titolo, banner SVG animato e voto ogni 6 ore · [AP↗](https://github.com/ygpzk/AP/commit/c2f8923f605830013b1800d7b87b994fb9e712d7)
 - **27 nov** · **pzkko.it** — la Frontiera rifinita, un foglio per esperimento · [AP↗](https://github.com/ygpzk/AP/commit/d616134eaf4ba5c19b0578db1580923de02bd3ce)
 - **27 nov** · **studio** — una vignetta per foglio, la pagina di prova e le foto · [AP↗](https://github.com/ygpzk/AP/commit/acb88fa600f2a313f1b74762c97302c314f7bbf4)
-- **27 nov** · **pzkko.it** — Giugnoh's Cast in bacheca, la community resta OLLARE · [AP↗](https://github.com/ygpzk/AP/commit/9b903967245691de6e56f97ad2e7adaab8aeb19f)
-- **27 nov** · **pzkko.it** — la Frontiera rifinita, un foglio per esperimento · [AP↗](https://github.com/ygpzk/AP/commit/2d42b0a0339e58af124339de95b74b71d26042e0)
 <!-- novita:fine -->
 
 <br>
@@ -110,7 +110,7 @@ qui c’è tutto il codice dei miei siti, dalla prima bozza alla produzione: htm
 <!-- cantiere:inizio -->
 | progetto | cos’è | ultimo push |
 |:--|:--|--:|
-| **[albertopecchini.it](https://www.albertopecchini.it)**<br><sub>[ygpzk/AP](https://github.com/ygpzk/AP)</sub> | il sito principale, il portfolio, e **pzkko.it**, la pagina per svago con discord dal vivo: siti statici scritti a mano, con Vite e niente framework | 27 nov 2026 |
+| **[albertopecchini.it](https://www.albertopecchini.it)**<br><sub>[ygpzk/AP](https://github.com/ygpzk/AP)</sub> | il sito principale, il portfolio, e **pzkko.it**, la pagina per svago con discord dal vivo: siti statici scritti a mano, con Vite e niente framework | 29 nov 2026 |
 | **[ing. dario donelli](https://dariodonelli.vercel.app)**<br><sub>[ygpzk/dariodonelli](https://github.com/ygpzk/dariodonelli)</sub> | l’archivio dei lavori dello studio dell’ing. Dario Donelli: 34 lavori dal 2010, in bianco e nero come la sua targa | 25 nov 2026 |
 | **[questo profilo](https://github.com/ygpzk)**<br><sub>[ygpzk/ygpzk](https://github.com/ygpzk/ygpzk)</sub> | il README che stai leggendo: si riscrive da solo, con le immagini disegnate nei caratteri del sito | 28 nov 2026 |
 <!-- cantiere:fine -->
@@ -120,7 +120,7 @@ qui c’è tutto il codice dei miei siti, dalla prima bozza alla produzione: htm
 ## ✦ i numeri
 
 <!-- numeri:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=47f58b1e"><img src="immagini/numeri-chiaro.svg?v=7ec9f79f" alt="i numeri: 841 commit, 4 giorni di fila, 36 in un giorno solo, 5 repository" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=bb02fdb3"><img src="immagini/numeri-chiaro.svg?v=ac1d0775" alt="i numeri: 847 commit, 1 giorno di fila, 36 in un giorno solo, 5 repository" width="100%"></picture>
 <!-- numeri:fine -->
 
 <picture>
@@ -135,7 +135,7 @@ qui c’è tutto il codice dei miei siti, dalla prima bozza alla produzione: htm
 <sub>i commit dell’ultimo anno settimana per settimana, da tutti i rami, i giorni in cui lavoro di più, a che ora finiscono i commit (ora italiana) e in quali progetti.</sub>
 
 <!-- attivita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=4146c984"><img src="immagini/attivita-chiaro.svg?v=75524b50" alt="quando lavoro: 841 commit nell’ultimo anno, settimana per settimana, per giorno e per ora" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=8f3d0794"><img src="immagini/attivita-chiaro.svg?v=87f5156f" alt="quando lavoro: 847 commit nell’ultimo anno, settimana per settimana, per giorno e per ora" width="100%"></picture>
 <!-- attivita:fine -->
 
 <br>
@@ -171,7 +171,7 @@ qui c’è tutto il codice dei miei siti, dalla prima bozza alla produzione: htm
 
 <p align="center">
   <!-- piede:inizio -->
-<sub>ultimo commit letto: <a href="https://github.com/ygpzk/AP/commit/7a7e5109c1a88016d3a7181aa8e4ac11189b778c"><code>7a7e510</code></a> del 27 nov 2026, 22:20 · il profilo si rifà da solo ogni 15 minuti</sub>
+<sub>ultimo commit letto: <a href="https://github.com/ygpzk/AP/commit/ea32279d1c61ec7dc6d52e03258ca54f158751c3"><code>ea32279</code></a> del 29 nov 2026, 03:48 · il profilo si rifà da solo ogni 15 minuti</sub>
 <!-- piede:fine -->
   <br>
   <sub>fatto a mano da <a href="https://www.albertopecchini.it">Alberto Pecchini</a> · <img src="https://komarev.com/ghpvc/?username=ygpzk&label=visite&color=007acc&style=flat-square" alt="visite" height="16" align="center"></sub>
