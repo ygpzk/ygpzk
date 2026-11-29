@@ -4,16 +4,16 @@
 //
 //   node profilo/genera.mjs          (con GH_TOKEN o GITHUB_TOKEN, se c'è)
 //
-// Lo lancia la Action «profilo» ogni 15 minuti: se non è cambiato niente, non
-// c'è niente da committare.
+// Lo lancia la Action «profilo» più volte al giorno (quando far partire i giri a
+// orario lo decide GitHub): se non è cambiato niente, non c'è niente da committare.
 
 import { createHash } from 'node:crypto'
 import { execFileSync } from 'node:child_process'
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
 import { caricaCaratteri } from './caratteri.mjs'
-import { commitRecenti, dettaglio, repository, calendario, automatico, storia } from './github.mjs'
+import { commitRecenti, dettaglio, repository, calendario, automatico, storia, senzaCopie } from './github.mjs'
 import { testa, tasto, numeri, TEMI } from './svg.mjs'
-import { discordCard, attivita } from './schede.mjs'
+import { discordCard, attivita, calendario3d } from './schede.mjs'
 import { discord } from './discord.mjs'
 
 const LOGIN = 'ygpzk'
@@ -26,8 +26,8 @@ const percorso = (p) => new URL(p, radice)
 // I progetti, a parole mie; un repository nuovo che non è qui compare lo stesso,
 // con la descrizione di GitHub.
 const PROGETTI = {
-  AP: { titolo: 'albertopecchini.it', sito: SITO, cosa: 'il sito principale, il portfolio, e **pzkko.it**, la pagina per svago con discord dal vivo: siti statici scritti a mano, con Vite e niente framework' },
-  dariodonelli: { titolo: 'ing. dario donelli', sito: 'https://dariodonelli.vercel.app', cosa: 'l’archivio dei lavori dello studio dell’ing. Dario Donelli: 34 lavori dal 2010, in bianco e nero come la sua targa' },
+  AP: { titolo: 'albertopecchini.it', sito: SITO, cosa: 'due siti e cinque programmi in un repository solo: il portfolio, **pzkko.it** col profilo discord dal vivo, e i programmi per windows **diretta os**, **lezioni os**, **posta os**, **pulizia os** e **matrici os**' },
+  dariodonelli: { titolo: 'ing. dario donelli', sito: 'https://dariodonelli.vercel.app', cosa: 'il sito dello studio dell’ing. Dario Donelli, in react: l’archivio di 34 lavori con le tavole e le fotografie, in bianco e nero come la sua targa' },
   ygpzk: { titolo: 'questo profilo', sito: `https://github.com/${LOGIN}`, cosa: 'il README che stai leggendo: si riscrive da solo, con le immagini disegnate nei caratteri del sito' },
 }
 
@@ -354,7 +354,9 @@ function sostituisci(readme, nome, contenuto) {
 async function main() {
   await caricaCaratteri()
   const [tutti, { repos, lingue }, cal, dc] = await Promise.all([commitRecenti(LOGIN), repository(LOGIN), calendario(LOGIN), discord()])
-  const miei = tutti.filter((c) => !automatico(c) && visibile(c.repo))
+  // un commit portato anche sul ramo di produzione (cherry-pick) si mostra una volta
+  const principali = Object.fromEntries(repos.map((r) => [r.completo, r.ramo]))
+  const miei = senzaCopie(tutti.filter((c) => !automatico(c) && visibile(c.repo)), principali).sort((a, b) => new Date(b.data) - new Date(a.data))
   // l'ultimo anno di commit, da tutti i rami dei progetti che si vedono
   const anno = (await storia(LOGIN, repos.filter((r) => visibile(r.completo) && r.nome !== LOGIN), { nomi: NOMI })).filter((c) => !automatico(c))
   const daiCommit = calendarioDaCommit(anno)
@@ -377,6 +379,8 @@ async function main() {
   const [numChiaro, numScuro] = ['chiaro', 'scuro'].map((t) => scrivi(`numeri-${t}.svg`, numeri(t, n)))
   const a = calcolaAttivita(daiCommit, anno)
   const [attChiaro, attScuro] = ['chiaro', 'scuro'].map((t) => scrivi(`attivita-${t}.svg`, attivita(t, a)))
+  // il calendario si disegna dai commit: quello dei contributi di GitHub può restare vuoto
+  const [calChiaro, calScuro] = ['chiaro', 'scuro'].map((t) => scrivi(`calendario-${t}.svg`, calendario3d(t, daiCommit)))
   const social = Object.entries(SOCIAL).map(([gruppo, g]) => {
     const pills = g.voci.map((k) => {
       const [chiaro, scuro] = ['chiaro', 'scuro'].map((t) => scrivi(`social-${gruppo}-${k.id}-${t}.svg`, tasto(t, k.testo, { pieno: k.pieno, piccolo: true })))
@@ -396,11 +400,12 @@ async function main() {
   readme = sostituisci(readme, 'cantiere', cantiere(repos))
   readme = sostituisci(readme, 'numeri', picture(numChiaro, numScuro, `i numeri: ${n.cifre.map((s) => `${s.valore} ${s.etichetta}`).join(', ')}`, 'width="100%"'))
   readme = sostituisci(readme, 'attivita', picture(attChiaro, attScuro, `quando lavoro: ${a.nCommit} commit nell’ultimo anno, settimana per settimana, per giorno e per ora`, 'width="100%"'))
+  readme = sostituisci(readme, 'calendario', picture(calChiaro, calScuro, `il calendario dei commit dell’ultimo anno in assonometria: ${daiCommit.totale} commit`, 'width="100%"'))
   readme = sostituisci(readme, 'social', social.join('\n\n'))
   // la scheda di Discord ha dentro avatar e banner: passa da jsDelivr, come l'hero
   if (existsSync(percorso('immagini/discord-chiaro.svg')))
     readme = sostituisci(readme, 'pzkko', `<a href="${PZKKO}">${picture(urlTesta('discord-chiaro.svg'), urlTesta('discord-scuro.svg'), `pzkko su discord, dal vivo${dc ? `: ${dc.stato}` : ''}`, 'width="100%"')}</a>`)
-  readme = sostituisci(readme, 'piede', `<sub>ultimo commit letto: <a href="${due[0]?.url || '#'}"><code>${due[0]?.sha.slice(0, 7) || '—'}</code></a> del ${due[0] ? quando(due[0].data) : '—'} · il profilo si rifà da solo ogni 15 minuti</sub>`)
+  readme = sostituisci(readme, 'piede', `<sub>ultimo commit letto: <a href="${due[0]?.url || '#'}"><code>${due[0]?.sha.slice(0, 7) || '—'}</code></a> del ${due[0] ? quando(due[0].data) : '—'} · il profilo si rifà da solo, più volte al giorno</sub>`)
   writeFileSync(percorso('README.md'), readme)
 
   console.log(`profilo rifatto: ${due.map((c) => c.sha.slice(0, 7)).join(', ')} · ${n.cifre.map((s) => `${s.valore} ${s.etichetta}`).join(' · ')} · discord ${dc ? dc.stato : 'non risponde'}`)

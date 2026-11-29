@@ -1,11 +1,13 @@
-# Rifà il README e le immagini del profilo (profilo/genera.mjs). Ogni 15 minuti,
-# a mano dalla scheda Actions, e quando cambia il generatore o il README. Se non
-# è cambiato niente non c'è niente da committare.
+# Rifà il README e le immagini del profilo (profilo/genera.mjs): a orario, a mano
+# dalla scheda Actions, e quando cambia il generatore o il README. Il giro a
+# orario è chiesto ogni ora, ma quando parte davvero lo decide GitHub, che i giri
+# programmati li rimanda e li salta. Se non è cambiato niente non c'è niente da
+# committare.
 name: profilo
 
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '23 * * * *' # lontano dall'ora piena, dove GitHub salta più giri
   workflow_dispatch:
   push:
     branches: [main]
@@ -14,7 +16,7 @@ on:
 permissions:
   contents: write
 
-# un giro alla volta, anche con «grafici»: tutti e due committano su main
+# un giro alla volta: committa su main
 concurrency:
   group: profilo
   cancel-in-progress: false

@@ -41,6 +41,21 @@ async function graphql(query, variables) {
 export const automatico = (c) =>
   /^Catture aggiornate/i.test(c.titolo) || /^profilo:/i.test(c.titolo) || /\[bot\]$/.test(c.autore || '')
 
+/**
+ * Un commit portato su un altro ramo col cherry-pick cambia sigla ma è lo stesso
+ * commit: stesso repository, stesso titolo, stessa ora in cui è stato scritto.
+ * Ne resta uno solo, quello del ramo principale se c'è.
+ */
+export function senzaCopie(commits, principali = {}) {
+  const tenuti = new Map()
+  for (const c of commits) {
+    const k = `${c.repo}|${c.titolo}|${c.scritto || c.data}`
+    const gia = tenuti.get(k)
+    if (!gia || (c.ramo && c.ramo === principali[c.repo] && gia.ramo !== c.ramo)) tenuti.set(k, c)
+  }
+  return [...tenuti.values()]
+}
+
 /** I commit recenti di `login`, dal più nuovo, senza merge né doppioni. */
 export async function commitRecenti(login, { quanti = 200 } = {}) {
   const events = []
@@ -84,6 +99,7 @@ export async function commitRecenti(login, { quanti = 200 } = {}) {
         titolo: titolo.trim(),
         corpo: resto.join('\n').trim(),
         data: c.commit.committer?.date || c.commit.author?.date,
+        scritto: c.commit.author?.date,
         autore: c.author?.login || c.commit.author?.name,
         url: c.html_url,
       })
@@ -162,7 +178,8 @@ export async function storia(login, repos, { nomi = [], giorni = 371 } = {}) {
       }
     }
   }
-  return [...visti.values()].filter(Boolean)
+  // lo stesso commit su due rami (cherry-pick) conta una volta
+  return senzaCopie([...visti.values()].filter(Boolean))
 }
 
 /**

@@ -1,6 +1,6 @@
 <!--
-  Questo README si rifà da solo: la Action «profilo» lancia profilo/genera.mjs ogni
-  15 minuti e riscrive le parti fra i segni «nome:inizio» e «nome:fine». Tutto il
+  Questo README si rifà da solo: la Action «profilo» lancia profilo/genera.mjs più
+  volte al giorno e riscrive le parti fra i segni «nome:inizio» e «nome:fine». Tutto il
   resto si scrive a mano, e il generatore non lo tocca.
 -->
 
@@ -24,7 +24,9 @@ diplomato geometra: rilevo e disegno edifici, scrivo siti web a mano, costruisco
 
 online sono anche **pzkko**, ma quello è solo per svago, un po’ come il profilo spam su instagram: sta su **[pzkko.it](https://pzkko.it)**, col mio profilo discord dal vivo.
 
-qui c’è tutto il codice dei miei siti, dalla prima bozza alla produzione: html, css e javascript senza framework, build con vite, immagini preparate da script, un server in casa per i dati e github actions che rifotografano i siti ogni ora. lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit alla volta — e qui sotto, aggiornato da solo, c’è l’ultima cosa che ho cambiato.
+qui c’è tutto il codice, dalla prima bozza alla produzione. i **siti**: html, css e javascript senza framework, build con vite, tailwind per pzkko.it e react per lo studio dell’ing. donelli, immagini preparate da script, un server in casa per i dati e github actions che rifotografano i siti ogni ora. e i **programmi per windows**, in c#, node.js e python: **diretta os** (la regia delle sovrimpressioni per le dirette), **lezioni os** (registra le lezioni e le trascrive mentre vanno), **posta os** (da appunti a email, dal terminale), **pulizia os** (dice cosa si può togliere da un progetto) e **matrici os** (lezioni ed esercizi sulle matrici).
+
+lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit alla volta — e qui sotto, aggiornato da solo, c’è l’ultima cosa che ho cambiato.
 
 <br>
 
@@ -60,31 +62,48 @@ qui c’è tutto il codice dei miei siti, dalla prima bozza alla produzione: htm
 
 ## ✦ cosa ho cambiato per ultimo
 
-<sub>i due commit più recenti, da tutti i repository e da tutti i rami. si leggono così: <code>!</code> modificato · <code>+</code> aggiunto · <code>−</code> rimosso.</sub>
+<sub>i due commit più recenti, da tutti i repository e da tutti i rami; un commit portato su due rami conta una volta. si leggono così: <code>!</code> modificato · <code>+</code> aggiunto · <code>−</code> rimosso.</sub>
 
 <!-- commit:inizio -->
-### ①&nbsp; il riquadro Adesso non finge «in diretta» col pc fermo
+### ①&nbsp; le vignette dello Studio rifatte, con le immagini di ogni esperimento
 
-🔧 **riparazione** in `pzkko.it` · [AP](https://github.com/ygpzk/AP) su `albertopecchini.it` · 29 nov 2026, 03:48 · [`ea32279`](https://github.com/ygpzk/AP/commit/ea32279d1c61ec7dc6d52e03258ca54f158751c3)
+✨ **novità** in `pzkko.it` · [AP](https://github.com/ygpzk/AP) su `main` · 29 nov 2026, 20:45 · [`a41db6d`](https://github.com/ygpzk/AP/commit/a41db6dc16d53d6ac92efa0996cb761d32a5c99c)
 
-> **i file:** <b>2</b> modificati &nbsp;·&nbsp; **le righe:** <b>+5</b> in più, <b>−0</b> in meno
+> **i file:** <b>23</b> modificati + <b>35</b> aggiunti &nbsp;·&nbsp; **le righe:** <b>+3954</b> in più, <b>−1332</b> in meno
 
 ```diff
-@@ pzkko.it/ @@
-! design/adesso-vivo.md  +1 −0
-! src/site.css  +4 −0
+@@ pzkko.it/public/ @@
+! assets/app.js  +6 −2
+! assets/studio/esperimenti/  (10 file modificati)
+! assets/studio/index.js  +102 −49
+! assets/studio/vignette/  (10 file modificati)
+! studio-prova/prova.js  +3 −1
++ assets/studio/vignette/cartolina/carta.webp
++ assets/studio/vignette/clip/lavagna.webp
++ assets/studio/vignette/clip/plastica.webp
++ assets/studio/vignette/costellazione/carta.webp
++ assets/studio/vignette/costellazione/cielo.webp
++ assets/studio/vignette/diario/  (4 file aggiunti)
++ assets/studio/vignette/meteo/  (6 file aggiunti)
++ assets/studio/vignette/pip/carta.webp
+# … e altre 5 righe come queste
 ```
 
-### ②&nbsp; il riquadro Adesso non finge «in diretta» col pc fermo
+### ②&nbsp; tolti i rimandi a file locali e i percorsi dell'archivio
 
-🔧 **riparazione** in `pzkko.it` · [AP](https://github.com/ygpzk/AP) su `main` · 29 nov 2026, 03:48 · [`9f409f7`](https://github.com/ygpzk/AP/commit/9f409f7c41fbff3627daa46038e87efa58165dc3)
+📝 **documenti** · [AP](https://github.com/ygpzk/AP) su `main` · 29 nov 2026, 19:47 · [`cab4125`](https://github.com/ygpzk/AP/commit/cab4125877f1ea197862d3a258a131bc517a8bda)
 
-> **i file:** <b>2</b> modificati &nbsp;·&nbsp; **le righe:** <b>+5</b> in più, <b>−0</b> in meno
+> **i file:** <b>8</b> modificati &nbsp;·&nbsp; **le righe:** <b>+14</b> in più, <b>−19</b> in meno
 
 ```diff
-@@ pzkko.it/ @@
-! design/adesso-vivo.md  +1 −0
-! src/site.css  +4 −0
+! .github/workflows/catture.yml  +1 −2
+! DirettaOS/README.md  +2 −2
+! DirettaOS/pubblico/scene/dove/fabbricati.js  +1 −2
+! LezioniOS/README.md  +3 −3
+! albertopecchini.it/src/art/sicurezza.js  +1 −1
+! pzkko.it/README.md  +4 −7
+! pzkko.it/scripts/cattura.mjs  +1 −1
+! pzkko.it/scripts/media.mjs  +1 −1
 ```
 <!-- commit:fine -->
 
@@ -93,14 +112,14 @@ qui c’è tutto il codice dei miei siti, dalla prima bozza alla produzione: htm
 ## ✦ novità
 
 <!-- novita:inizio -->
-**negli ultimi 7 giorni** 108 commit, soprattutto su `pzkko.it` (46), `tt` (13), `ig` (8), `direttaos` (7).
+**negli ultimi 7 giorni** 103 commit, soprattutto su `pzkko.it` (42), `tt` (13), `ig` (8), `direttaos` (7).
 
-- **29 nov** · **pzkko.it** — catture vere per tutte le schede, community e chat rifatte · [AP↗](https://github.com/ygpzk/AP/commit/fcb6ba24aa36cdf9aefaedbd3620fb3a7a512178)
+- **29 nov** · **pzkko.it** — le vignette dello Studio rifatte, con le immagini di ogni esperimento · [AP↗](https://github.com/ygpzk/AP/commit/a41db6dc16d53d6ac92efa0996cb761d32a5c99c)
+- **29 nov** · **pzkko.it** — portafoglio nuovo e voti del podcast sul server, anche a mezze stelle · [AP↗](https://github.com/ygpzk/AP/commit/776b9c9f6ae21f5bcd3cdc547b5e1e14f699b0bb)
 - **29 nov** · **pzkko.it** — catture vere per tutte le schede, community e chat rifatte · [AP↗](https://github.com/ygpzk/AP/commit/9917b0d1f90602b524b0990ee659dd72ebdaa3db)
-- **27 nov** · **pzkko.it** — podcast con titolo, banner SVG animato e voto ogni 6 ore · [AP↗](https://github.com/ygpzk/AP/commit/7a7e5109c1a88016d3a7181aa8e4ac11189b778c)
 - **27 nov** · **pzkko.it** — podcast con titolo, banner SVG animato e voto ogni 6 ore · [AP↗](https://github.com/ygpzk/AP/commit/c2f8923f605830013b1800d7b87b994fb9e712d7)
-- **27 nov** · **pzkko.it** — la Frontiera rifinita, un foglio per esperimento · [AP↗](https://github.com/ygpzk/AP/commit/d616134eaf4ba5c19b0578db1580923de02bd3ce)
-- **27 nov** · **studio** — una vignetta per foglio, la pagina di prova e le foto · [AP↗](https://github.com/ygpzk/AP/commit/acb88fa600f2a313f1b74762c97302c314f7bbf4)
+- **27 nov** · **pzkko.it** — la Frontiera rifinita, un foglio per esperimento · [AP↗](https://github.com/ygpzk/AP/commit/2d42b0a0339e58af124339de95b74b71d26042e0)
+- **27 nov** · **studio** — una vignetta per foglio, la pagina di prova e le foto · [AP↗](https://github.com/ygpzk/AP/commit/fe64f1a4f8ed6aec72b5160e616ec74555f34a09)
 <!-- novita:fine -->
 
 <br>
@@ -110,8 +129,8 @@ qui c’è tutto il codice dei miei siti, dalla prima bozza alla produzione: htm
 <!-- cantiere:inizio -->
 | progetto | cos’è | ultimo push |
 |:--|:--|--:|
-| **[albertopecchini.it](https://www.albertopecchini.it)**<br><sub>[ygpzk/AP](https://github.com/ygpzk/AP)</sub> | il sito principale, il portfolio, e **pzkko.it**, la pagina per svago con discord dal vivo: siti statici scritti a mano, con Vite e niente framework | 29 nov 2026 |
-| **[ing. dario donelli](https://dariodonelli.vercel.app)**<br><sub>[ygpzk/dariodonelli](https://github.com/ygpzk/dariodonelli)</sub> | l’archivio dei lavori dello studio dell’ing. Dario Donelli: 34 lavori dal 2010, in bianco e nero come la sua targa | 25 nov 2026 |
+| **[albertopecchini.it](https://www.albertopecchini.it)**<br><sub>[ygpzk/AP](https://github.com/ygpzk/AP)</sub> | due siti e cinque programmi in un repository solo: il portfolio, **pzkko.it** col profilo discord dal vivo, e i programmi per windows **diretta os**, **lezioni os**, **posta os**, **pulizia os** e **matrici os** | 29 nov 2026 |
+| **[ing. dario donelli](https://dariodonelli.vercel.app)**<br><sub>[ygpzk/dariodonelli](https://github.com/ygpzk/dariodonelli)</sub> | il sito dello studio dell’ing. Dario Donelli, in react: l’archivio di 34 lavori con le tavole e le fotografie, in bianco e nero come la sua targa | 25 nov 2026 |
 | **[questo profilo](https://github.com/ygpzk)**<br><sub>[ygpzk/ygpzk](https://github.com/ygpzk/ygpzk)</sub> | il README che stai leggendo: si riscrive da solo, con le immagini disegnate nei caratteri del sito | 29 nov 2026 |
 <!-- cantiere:fine -->
 
@@ -120,13 +139,12 @@ qui c’è tutto il codice dei miei siti, dalla prima bozza alla produzione: htm
 ## ✦ i numeri
 
 <!-- numeri:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=bb02fdb3"><img src="immagini/numeri-chiaro.svg?v=ac1d0775" alt="i numeri: 847 commit, 1 giorno di fila, 36 in un giorno solo, 5 repository" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=156bf055"><img src="immagini/numeri-chiaro.svg?v=3fa1a27d" alt="i numeri: 860 commit, 1 giorno di fila, 40 in un giorno solo, 5 repository" width="100%"></picture>
 <!-- numeri:fine -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/3d-scuro.svg">
-  <img src="profile-3d-contrib/3d-chiaro.svg" alt="il calendario dei contributi in 3D" width="100%">
-</picture>
+<!-- calendario:inizio -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=b7e4c829"><img src="immagini/calendario-chiaro.svg?v=ec195751" alt="il calendario dei commit dell’ultimo anno in assonometria: 860 commit" width="100%"></picture>
+<!-- calendario:fine -->
 
 <br>
 
@@ -135,7 +153,7 @@ qui c’è tutto il codice dei miei siti, dalla prima bozza alla produzione: htm
 <sub>i commit dell’ultimo anno settimana per settimana, da tutti i rami, i giorni in cui lavoro di più, a che ora finiscono i commit (ora italiana) e in quali progetti.</sub>
 
 <!-- attivita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=8f3d0794"><img src="immagini/attivita-chiaro.svg?v=87f5156f" alt="quando lavoro: 847 commit nell’ultimo anno, settimana per settimana, per giorno e per ora" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=20850e0e"><img src="immagini/attivita-chiaro.svg?v=32a6dc0e" alt="quando lavoro: 860 commit nell’ultimo anno, settimana per settimana, per giorno e per ora" width="100%"></picture>
 <!-- attivita:fine -->
 
 <br>
@@ -145,12 +163,12 @@ qui c’è tutto il codice dei miei siti, dalla prima bozza alla produzione: htm
 <!-- nelle URL le virgole si scrivono %2C: GitHub taglia lo srcset del tema scuro alla prima virgola -->
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Chtml%2Ccss%2Cnodejs%2Cvite%2Cthreejs%2Cvercel%2Cgithubactions%2Cgit%2Cvscode%2Cfigma%2Cpy%2Cpowershell%2Ccloudflare&theme=dark&perline=15">
-    <img src="https://skillicons.dev/icons?i=js%2Cts%2Chtml%2Ccss%2Cnodejs%2Cvite%2Cthreejs%2Cvercel%2Cgithubactions%2Cgit%2Cvscode%2Cfigma%2Cpy%2Cpowershell%2Ccloudflare&theme=light&perline=15" alt="javascript, typescript, html, css, node.js, vite, three.js, vercel, github actions, git, vs code, figma, python, powershell, cloudflare" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Chtml%2Ccss%2Cnodejs%2Cvite%2Ctailwind%2Creact%2Cthreejs%2Ccs%2Cpy%2Cpowershell%2Cvercel%2Ccloudflare%2Cgithubactions%2Cgit%2Cvscode%2Cfigma&theme=dark&perline=9">
+    <img src="https://skillicons.dev/icons?i=js%2Cts%2Chtml%2Ccss%2Cnodejs%2Cvite%2Ctailwind%2Creact%2Cthreejs%2Ccs%2Cpy%2Cpowershell%2Cvercel%2Ccloudflare%2Cgithubactions%2Cgit%2Cvscode%2Cfigma&theme=light&perline=9" alt="javascript, typescript, html, css, node.js, vite, tailwind css, react, three.js, c#, python, powershell, vercel, cloudflare, github actions, git, vs code, figma" width="100%">
   </picture>
 </p>
 
-<sub>e poi claude code, sharp, ffmpeg, puppeteer, resend, lighthouse e un server di casa dietro tailscale funnel.</sub>
+<sub>e poi claude code, sharp, ffmpeg, whisper, puppeteer, playwright, resend, lanyard, lighthouse e un server di casa dietro tailscale funnel.</sub>
 
 <br>
 
@@ -159,19 +177,14 @@ qui c’è tutto il codice dei miei siti, dalla prima bozza alla produzione: htm
 <sub>il mio profilo discord, dal vivo: lo stato, cosa sto ascoltando o giocando, i badge e i collegamenti, nei colori del mio tema. si rifà da solo col resto del profilo; i cristalli verdi sono il mio effetto del profilo, ridisegnato a mano.</sub>
 
 <!-- pzkko:inizio -->
-<a href="https://pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@5655d56ec049/immagini/discord-scuro.svg"><img src="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@5655d56ec049/immagini/discord-chiaro.svg" alt="pzkko su discord, dal vivo: offline" width="100%"></picture></a>
+<a href="https://pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@5655d56ec049/immagini/discord-scuro.svg"><img src="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@5655d56ec049/immagini/discord-chiaro.svg" alt="pzkko su discord, dal vivo: online" width="100%"></picture></a>
 <!-- pzkko:fine -->
 
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="immagini/serpente-scuro.svg">
-  <img src="immagini/serpente-chiaro.svg" alt="un serpente che mangia il calendario dei contributi" width="100%">
-</picture>
+<br>
 
 <p align="center">
   <!-- piede:inizio -->
-<sub>ultimo commit letto: <a href="https://github.com/ygpzk/AP/commit/ea32279d1c61ec7dc6d52e03258ca54f158751c3"><code>ea32279</code></a> del 29 nov 2026, 03:48 · il profilo si rifà da solo ogni 15 minuti</sub>
+<sub>ultimo commit letto: <a href="https://github.com/ygpzk/AP/commit/a41db6dc16d53d6ac92efa0996cb761d32a5c99c"><code>a41db6d</code></a> del 29 nov 2026, 20:45 · il profilo si rifà da solo, più volte al giorno</sub>
 <!-- piede:fine -->
   <br>
   <sub>fatto a mano da <a href="https://www.albertopecchini.it">Alberto Pecchini</a> · <img src="https://komarev.com/ghpvc/?username=ygpzk&label=visite&color=007acc&style=flat-square" alt="visite" height="16" align="center"></sub>
