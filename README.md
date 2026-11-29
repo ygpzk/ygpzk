@@ -139,11 +139,11 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ i numeri
 
 <!-- numeri:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=156bf055"><img src="immagini/numeri-chiaro.svg?v=3fa1a27d" alt="i numeri: 860 commit, 1 giorno di fila, 40 in un giorno solo, 5 repository" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=7b2e0b9c"><img src="immagini/numeri-chiaro.svg?v=10c832c3" alt="i numeri: 836 commit, 1 giorno di fila, 35 in un giorno solo, 5 repository" width="100%"></picture>
 <!-- numeri:fine -->
 
 <!-- calendario:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=b7e4c829"><img src="immagini/calendario-chiaro.svg?v=ec195751" alt="il calendario dei commit dell’ultimo anno in assonometria: 860 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=2db08bf6"><img src="immagini/calendario-chiaro.svg?v=dd1ee6b2" alt="il calendario dei commit dell’ultimo anno in assonometria: 836 commit" width="100%"></picture>
 <!-- calendario:fine -->
 
 <br>
@@ -153,7 +153,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>i commit dell’ultimo anno settimana per settimana, da tutti i rami, i giorni in cui lavoro di più, a che ora finiscono i commit (ora italiana) e in quali progetti.</sub>
 
 <!-- attivita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=20850e0e"><img src="immagini/attivita-chiaro.svg?v=32a6dc0e" alt="quando lavoro: 860 commit nell’ultimo anno, settimana per settimana, per giorno e per ora" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=976fe7f1"><img src="immagini/attivita-chiaro.svg?v=f888fd83" alt="quando lavoro: 836 commit nell’ultimo anno, settimana per settimana, per giorno e per ora" width="100%"></picture>
 <!-- attivita:fine -->
 
 <br>
@@ -177,7 +177,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>il mio profilo discord, dal vivo: lo stato, cosa sto ascoltando o giocando, i badge e i collegamenti, nei colori del mio tema. si rifà da solo col resto del profilo; i cristalli verdi sono il mio effetto del profilo, ridisegnato a mano.</sub>
 
 <!-- pzkko:inizio -->
-<a href="https://pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@5655d56ec049/immagini/discord-scuro.svg"><img src="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@5655d56ec049/immagini/discord-chiaro.svg" alt="pzkko su discord, dal vivo: online" width="100%"></picture></a>
+<a href="https://pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@d1f10bbe28fe/immagini/discord-scuro.svg"><img src="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@d1f10bbe28fe/immagini/discord-chiaro.svg" alt="pzkko su discord, dal vivo: online" width="100%"></picture></a>
 <!-- pzkko:fine -->
 
 <br>
