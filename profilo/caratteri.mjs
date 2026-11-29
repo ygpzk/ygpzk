@@ -130,3 +130,21 @@ export function metriche(key, size) {
   const k = size / f.unitsPerEm
   return { ascent: f.ascent * k, descent: f.descent * k, xHeight: (f.xHeight || 0) * k, capHeight: (f.capHeight || 0) * k }
 }
+
+// ── I caratteri di pzkko.it ─────────────────────────────────────────────────
+
+// Caratteri statici arrivati da fuori (pzkko.it li serve in /fonts/): si
+// registrano con una chiave, e se uno non arriva la chiave punta a uno di qui.
+const RISERVA = { gg: 'sans', ggForte: 'sansForte', ggNero: 'sansForte', ggMono: 'mono', prezzo: 'discord', ginto: 'discord' }
+
+/** `mappa`: chiave → Buffer del woff2, o null se non è arrivato. */
+export async function registraCaratteri(mappa) {
+  for (const [key, woff2] of Object.entries(mappa)) {
+    try {
+      if (!woff2) throw new Error('non arrivato')
+      fonts[key] = fontkit.create(Buffer.from(await decompress(woff2)))
+    } catch {
+      fonts[key] = font(RISERVA[key] || 'sans')
+    }
+  }
+}

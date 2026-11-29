@@ -33,28 +33,31 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ dove trovarmi
 
 <!-- social:inizio -->
-<p><b>alberto pecchini</b> <sub>· il lavoro, e il sito principale</sub><br>
-  <a href="https://www.albertopecchini.it" title="albertopecchini.it"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-alberto-sito-scuro.svg?v=778a00c0"><img src="immagini/social-alberto-sito-chiaro.svg?v=54fd8f92" alt="albertopecchini.it" height="40"></picture></a>
-  <a href="https://www.instagram.com/albertoxpecchini/" title="instagram @albertoxpecchini"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-alberto-instagram-scuro.svg?v=02eb0c28"><img src="immagini/social-alberto-instagram-chiaro.svg?v=d0c153f5" alt="instagram @albertoxpecchini" height="40"></picture></a>
-  <a href="https://www.tiktok.com/@albertoxpecchini" title="tiktok @albertoxpecchini"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-alberto-tiktok-scuro.svg?v=3e352d45"><img src="immagini/social-alberto-tiktok-chiaro.svg?v=079ccb0b" alt="tiktok @albertoxpecchini" height="40"></picture></a>
-  <a href="https://www.threads.net/@albertoxpecchini" title="threads @albertoxpecchini"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-alberto-threads-scuro.svg?v=6df18e3d"><img src="immagini/social-alberto-threads-chiaro.svg?v=5077c929" alt="threads @albertoxpecchini" height="40"></picture></a>
-  <a href="https://www.youtube.com/@alberto-h7y3h" title="youtube @alberto-h7y3h"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-alberto-youtube-scuro.svg?v=d2050a87"><img src="immagini/social-alberto-youtube-chiaro.svg?v=88bc3d7b" alt="youtube @alberto-h7y3h" height="40"></picture></a>
-  <a href="https://t.me/albertopecchini" title="telegram @albertopecchini"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-alberto-telegram-scuro.svg?v=7c04f884"><img src="immagini/social-alberto-telegram-chiaro.svg?v=56a39d30" alt="telegram @albertopecchini" height="40"></picture></a>
-  <a href="https://www.pinterest.com/albertoxpecchini/" title="pinterest albertoxpecchini"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-alberto-pinterest-scuro.svg?v=d380239c"><img src="immagini/social-alberto-pinterest-chiaro.svg?v=9f522250" alt="pinterest albertoxpecchini" height="40"></picture></a>
-  <a href="https://www.snapchat.com/add/albertoxpecchini" title="snapchat albertoxpecchini"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-alberto-snapchat-scuro.svg?v=27bf58b0"><img src="immagini/social-alberto-snapchat-chiaro.svg?v=2dbf1d07" alt="snapchat albertoxpecchini" height="40"></picture></a>
-  <a href="https://kick.com/albertoxpecchini" title="kick albertoxpecchini"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-alberto-kick-scuro.svg?v=20771cbc"><img src="immagini/social-alberto-kick-chiaro.svg?v=e844a587" alt="kick albertoxpecchini" height="40"></picture></a>
+<p><b>alberto pecchini</b> <sub>· il lavoro, e il sito principale</sub></p>
+<p>
+  <a href="https://www.albertopecchini.it" title="albertopecchini.it"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-alberto-sito-scuro.svg?v=ff03996c"><img src="immagini/social-alberto-sito-chiaro.svg?v=d42a2c13" alt="albertopecchini.it" height="44"></picture></a>
+  <a href="https://www.instagram.com/albertoxpecchini/" title="instagram @albertoxpecchini"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-alberto-instagram-personale-scuro.svg?v=16bccf0d"><img src="immagini/social-alberto-instagram-personale-chiaro.svg?v=cf128ded" alt="instagram @albertoxpecchini" height="44"></picture></a>
+  <a href="https://www.tiktok.com/@albertoxpecchini" title="tiktok @albertoxpecchini"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-alberto-tiktok-scuro.svg?v=3bfed2cb"><img src="immagini/social-alberto-tiktok-chiaro.svg?v=ee8e88bd" alt="tiktok @albertoxpecchini" height="44"></picture></a>
+  <a href="https://www.youtube.com/@alberto-h7y3h" title="youtube @alberto-h7y3h"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-alberto-youtube-scuro.svg?v=d696c263"><img src="immagini/social-alberto-youtube-chiaro.svg?v=10d7c8fd" alt="youtube @alberto-h7y3h" height="44"></picture></a>
+  <a href="https://www.pinterest.com/albertoxpecchini/" title="pinterest @albertoxpecchini"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-alberto-pinterest-scuro.svg?v=30426fb5"><img src="immagini/social-alberto-pinterest-chiaro.svg?v=1b92af9a" alt="pinterest @albertoxpecchini" height="44"></picture></a>
+  <a href="https://soundcloud.com/albertoxpecchini" title="soundcloud @albertoxpecchini"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-alberto-soundcloud-scuro.svg?v=1133a52d"><img src="immagini/social-alberto-soundcloud-chiaro.svg?v=365898f7" alt="soundcloud @albertoxpecchini" height="44"></picture></a>
+  <a href="https://t.me/albertopecchini" title="telegram @albertopecchini"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-alberto-telegram-scuro.svg?v=2f194d2c"><img src="immagini/social-alberto-telegram-chiaro.svg?v=d0a75050" alt="telegram @albertopecchini" height="44"></picture></a>
 </p>
 
-<p><b>pzkko</b> <sub>· online solo per svago, un po’ come il profilo spam di instagram</sub><br>
-  <a href="https://pzkko.it" title="pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-sito-scuro.svg?v=7ce4d773"><img src="immagini/social-pzkko-sito-chiaro.svg?v=7d39114a" alt="pzkko.it" height="40"></picture></a>
-  <a href="https://discord.com/users/459791358899519498" title="discord pzkko"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-discord-scuro.svg?v=96c93128"><img src="immagini/social-pzkko-discord-chiaro.svg?v=b2a2efdc" alt="discord pzkko" height="40"></picture></a>
-  <a href="https://www.instagram.com/pzkko/" title="instagram @pzkko"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-instagram-scuro.svg?v=02eb0c28"><img src="immagini/social-pzkko-instagram-chiaro.svg?v=d0c153f5" alt="instagram @pzkko" height="40"></picture></a>
-  <a href="https://www.twitch.tv/pzkko" title="twitch pzkko"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-twitch-scuro.svg?v=79ef7f33"><img src="immagini/social-pzkko-twitch-chiaro.svg?v=50532c36" alt="twitch pzkko" height="40"></picture></a>
-  <a href="https://steamcommunity.com/profiles/76561198971719489/" title="steam ygpzk"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-steam-scuro.svg?v=15ad83cc"><img src="immagini/social-pzkko-steam-chiaro.svg?v=c1397b6f" alt="steam ygpzk" height="40"></picture></a>
-  <a href="https://www.reddit.com/user/yungpzkko/" title="reddit u/yungpzkko"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-reddit-scuro.svg?v=a3d5641a"><img src="immagini/social-pzkko-reddit-chiaro.svg?v=45d6fe6e" alt="reddit u/yungpzkko" height="40"></picture></a>
-  <a href="https://open.spotify.com/user/qeefs44bv4bpoa7dk8epagrxf" title="spotify"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-spotify-scuro.svg?v=5df768d2"><img src="immagini/social-pzkko-spotify-chiaro.svg?v=b7a1b50e" alt="spotify" height="40"></picture></a>
-  <a href="https://x.com/ygpzk" title="x @ygpzk"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-x-scuro.svg?v=25eb2033"><img src="immagini/social-pzkko-x-chiaro.svg?v=93527022" alt="x @ygpzk" height="40"></picture></a>
-  <a href="https://github.com/ygpzk" title="github ygpzk"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-github-scuro.svg?v=2b819be5"><img src="immagini/social-pzkko-github-chiaro.svg?v=e7012144" alt="github ygpzk" height="40"></picture></a>
+<p><b>pzkko</b> <sub>· online solo per svago, un po’ come il profilo spam di instagram</sub></p>
+<p>
+  <a href="https://pzkko.it" title="pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-sito-scuro.svg?v=23af1f26"><img src="immagini/social-pzkko-sito-chiaro.svg?v=23af1f26" alt="pzkko.it" height="44"></picture></a>
+  <a href="https://discord.com/users/459791358899519498" title="discord @pzkko"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-discord-scuro.svg?v=ac6450a1"><img src="immagini/social-pzkko-discord-chiaro.svg?v=cb725868" alt="discord @pzkko" height="44"></picture></a>
+  <a href="https://www.instagram.com/pzkko/" title="instagram @pzkko"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-instagram-scuro.svg?v=43f4c7ab"><img src="immagini/social-pzkko-instagram-chiaro.svg?v=b9a6a759" alt="instagram @pzkko" height="44"></picture></a>
+  <a href="https://x.com/ygpzk" title="x @ygpzk"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-x-scuro.svg?v=7e961f8f"><img src="immagini/social-pzkko-x-chiaro.svg?v=b881a379" alt="x @ygpzk" height="44"></picture></a>
+  <a href="https://www.threads.com/@pzkko" title="threads @pzkko"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-threads-scuro.svg?v=d958e853"><img src="immagini/social-pzkko-threads-chiaro.svg?v=4c04c92b" alt="threads @pzkko" height="44"></picture></a>
+  <a href="https://www.twitch.tv/pzkko" title="twitch @pzkko"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-twitch-scuro.svg?v=8fb87477"><img src="immagini/social-pzkko-twitch-chiaro.svg?v=73ed0f47" alt="twitch @pzkko" height="44"></picture></a>
+  <a href="https://kick.com/pzkko" title="kick @pzkko"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-kick-scuro.svg?v=4653b989"><img src="immagini/social-pzkko-kick-chiaro.svg?v=ff262048" alt="kick @pzkko" height="44"></picture></a>
+  <a href="https://steamcommunity.com/profiles/76561198971719489" title="steam @ygpzk"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-steam-scuro.svg?v=b9309a6b"><img src="immagini/social-pzkko-steam-chiaro.svg?v=a5d62a70" alt="steam @ygpzk" height="44"></picture></a>
+  <a href="https://open.spotify.com/user/31cmhsgssvyib5yi7nl6xeuv4rrm" title="spotify @pzkko"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-spotify-scuro.svg?v=e8cd8cd6"><img src="immagini/social-pzkko-spotify-chiaro.svg?v=1b7c04ce" alt="spotify @pzkko" height="44"></picture></a>
+  <a href="https://www.reddit.com/user/yungpzkko/" title="reddit u/yungpzkko"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-reddit-scuro.svg?v=7c95755a"><img src="immagini/social-pzkko-reddit-chiaro.svg?v=2722ba8a" alt="reddit u/yungpzkko" height="44"></picture></a>
+  <a href="https://www.snapchat.com/add/albertopecchini" title="snapchat @albertopecchini"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-snapchat-scuro.svg?v=c77c280c"><img src="immagini/social-pzkko-snapchat-chiaro.svg?v=9c00c70c" alt="snapchat @albertopecchini" height="44"></picture></a>
+  <a href="https://github.com/ygpzk" title="github @ygpzk"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/social-pzkko-github-scuro.svg?v=a2673e1a"><img src="immagini/social-pzkko-github-chiaro.svg?v=9b3f7b11" alt="github @ygpzk" height="44"></picture></a>
 </p>
 <!-- social:fine -->
 
@@ -62,14 +65,12 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 
 ## ✦ cosa ho cambiato per ultimo
 
-<sub>i due commit più recenti, da tutti i repository e da tutti i rami; un commit portato su due rami conta una volta. si leggono così: <code>!</code> modificato · <code>+</code> aggiunto · <code>−</code> rimosso.</sub>
+<sub>i tre commit più recenti, da tutti i repository e da tutti i rami; un commit portato su due rami conta una volta. ogni testata porta al commit; sotto si aprono i file: <code>!</code> modificato · <code>+</code> aggiunto · <code>−</code> rimosso.</sub>
 
 <!-- commit:inizio -->
-### ①&nbsp; le vignette dello Studio rifatte, con le immagini di ogni esperimento
+<a href="https://github.com/ygpzk/AP/commit/a41db6dc16d53d6ac92efa0996cb761d32a5c99c"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-1-scuro.svg?v=08ed6963"><img src="immagini/commit-1-chiaro.svg?v=80f6e0c8" alt="novità in pzkko.it: le vignette dello Studio rifatte, con le immagini di ogni esperimento" width="100%"></picture></a>
 
-✨ **novità** in `pzkko.it` · [AP](https://github.com/ygpzk/AP) su `main` · 29 nov 2026, 20:45 · [`a41db6d`](https://github.com/ygpzk/AP/commit/a41db6dc16d53d6ac92efa0996cb761d32a5c99c)
-
-> **i file:** <b>23</b> modificati + <b>35</b> aggiunti &nbsp;·&nbsp; **le righe:** <b>+3954</b> in più, <b>−1332</b> in meno
+<details><summary><b>i file</b> · 23 modificati + 35 aggiunti</summary>
 
 ```diff
 @@ pzkko.it/public/ @@
@@ -89,11 +90,13 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 # … e altre 5 righe come queste
 ```
 
-### ②&nbsp; tolti i rimandi a file locali e i percorsi dell'archivio
+</details>
 
-📝 **documenti** · [AP](https://github.com/ygpzk/AP) su `main` · 29 nov 2026, 19:47 · [`cab4125`](https://github.com/ygpzk/AP/commit/cab4125877f1ea197862d3a258a131bc517a8bda)
+<br>
 
-> **i file:** <b>8</b> modificati &nbsp;·&nbsp; **le righe:** <b>+14</b> in più, <b>−19</b> in meno
+<a href="https://github.com/ygpzk/AP/commit/cab4125877f1ea197862d3a258a131bc517a8bda"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-2-scuro.svg?v=a26d7c3b"><img src="immagini/commit-2-chiaro.svg?v=14273e44" alt="documenti: tolti i rimandi a file locali e i percorsi dell'archivio" width="100%"></picture></a>
+
+<details><summary><b>i file</b> · 8 modificati</summary>
 
 ```diff
 ! .github/workflows/catture.yml  +1 −2
@@ -105,21 +108,51 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ! pzkko.it/scripts/cattura.mjs  +1 −1
 ! pzkko.it/scripts/media.mjs  +1 −1
 ```
+
+</details>
+
+<br>
+
+<a href="https://github.com/ygpzk/AP/commit/0409173d514f84b33ffedc489b1cd7c76cb65cd6"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-3-scuro.svg?v=1dc6a877"><img src="immagini/commit-3-chiaro.svg?v=dc0b4a78" alt="documenti: README rifatto, regole per gli agenti e pulizia dei file non necessari" width="100%"></picture></a>
+
+<details><summary><b>i file</b> · 3 modificati − 30 rimossi</summary>
+
+```diff
+! .gitignore  +20 −19
+! AGENTS.md  +24 −49
+! README.md  +172 −48
+- DirettaOS/  (4 file rimossi)
+- LezioniOS/orario.json  +0 −39
+- albertopecchini.it/tools/email-generator/emails/attachments/Orario-I-semestre-2026-27.pdf
+- albertopecchini.it/tools/email-generator/emails/in/2026-10-20-curtatone-controviale-toscani.md  +0 −74
+- esperimenti/preventivo-allianz-mirtilli/  (4 file rimossi)
+- pzkko.it/CLAUDE.md  +0 −99
+- pzkko.it/design/  (18 file rimossi)
+```
+
+</details>
 <!-- commit:fine -->
 
 <br>
 
-## ✦ novità
+## ✦ le novità
 
 <!-- novita:inizio -->
-**negli ultimi 7 giorni** 103 commit, soprattutto su `pzkko.it` (42), `tt` (13), `ig` (8), `direttaos` (7).
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=62208932"><img src="immagini/settimana-chiaro.svg?v=469265b3" alt="gli ultimi 7 giorni: 103 commit" width="100%"></picture>
 
-- **29 nov** · **pzkko.it** — le vignette dello Studio rifatte, con le immagini di ogni esperimento · [AP↗](https://github.com/ygpzk/AP/commit/a41db6dc16d53d6ac92efa0996cb761d32a5c99c)
-- **29 nov** · **pzkko.it** — portafoglio nuovo e voti del podcast sul server, anche a mezze stelle · [AP↗](https://github.com/ygpzk/AP/commit/776b9c9f6ae21f5bcd3cdc547b5e1e14f699b0bb)
-- **29 nov** · **pzkko.it** — catture vere per tutte le schede, community e chat rifatte · [AP↗](https://github.com/ygpzk/AP/commit/9917b0d1f90602b524b0990ee659dd72ebdaa3db)
-- **27 nov** · **pzkko.it** — podcast con titolo, banner SVG animato e voto ogni 6 ore · [AP↗](https://github.com/ygpzk/AP/commit/c2f8923f605830013b1800d7b87b994fb9e712d7)
-- **27 nov** · **pzkko.it** — la Frontiera rifinita, un foglio per esperimento · [AP↗](https://github.com/ygpzk/AP/commit/2d42b0a0339e58af124339de95b74b71d26042e0)
-- **27 nov** · **studio** — una vignetta per foglio, la pagina di prova e le foto · [AP↗](https://github.com/ygpzk/AP/commit/fe64f1a4f8ed6aec72b5160e616ec74555f34a09)
+**29 nov**
+
+- `pzkko.it` le vignette dello Studio rifatte, con le immagini di ogni esperimento · [`a41db6d`](https://github.com/ygpzk/AP/commit/a41db6dc16d53d6ac92efa0996cb761d32a5c99c)
+- `pzkko.it` portafoglio nuovo e voti del podcast sul server, anche a mezze stelle · [`776b9c9`](https://github.com/ygpzk/AP/commit/776b9c9f6ae21f5bcd3cdc547b5e1e14f699b0bb)
+- `pzkko.it` catture vere per tutte le schede, community e chat rifatte · [`9917b0d`](https://github.com/ygpzk/AP/commit/9917b0d1f90602b524b0990ee659dd72ebdaa3db)
+
+**27 nov**
+
+- `pzkko.it` podcast con titolo, banner SVG animato e voto ogni 6 ore · [`c2f8923`](https://github.com/ygpzk/AP/commit/c2f8923f605830013b1800d7b87b994fb9e712d7)
+- `pzkko.it` la Frontiera rifinita, un foglio per esperimento · [`2d42b0a`](https://github.com/ygpzk/AP/commit/2d42b0a0339e58af124339de95b74b71d26042e0)
+- `studio` una vignetta per foglio, la pagina di prova e le foto · [`fe64f1a`](https://github.com/ygpzk/AP/commit/fe64f1a4f8ed6aec72b5160e616ec74555f34a09)
+- `pzkko.it` Giugnoh's Cast in bacheca, la community resta OLLARE · [`43ea134`](https://github.com/ygpzk/AP/commit/43ea1340fd35893041a15f9d9a3da91f8f2a3810)
+- `pzkko.it` le miniature vive di tutte le 32 app · [`6a8b1e6`](https://github.com/ygpzk/AP/commit/6a8b1e65cc074d2e2b27a0a045616dc2d5e80379)
 <!-- novita:fine -->
 
 <br>
@@ -127,11 +160,25 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ in cantiere
 
 <!-- cantiere:inizio -->
-| progetto | cos’è | ultimo push |
-|:--|:--|--:|
-| **[albertopecchini.it](https://www.albertopecchini.it)**<br><sub>[ygpzk/AP](https://github.com/ygpzk/AP)</sub> | due siti e cinque programmi in un repository solo: il portfolio, **pzkko.it** col profilo discord dal vivo, e i programmi per windows **diretta os**, **lezioni os**, **posta os**, **pulizia os** e **matrici os** | 29 nov 2026 |
-| **[ing. dario donelli](https://dariodonelli.vercel.app)**<br><sub>[ygpzk/dariodonelli](https://github.com/ygpzk/dariodonelli)</sub> | il sito dello studio dell’ing. Dario Donelli, in react: l’archivio di 34 lavori con le tavole e le fotografie, in bianco e nero come la sua targa | 25 nov 2026 |
-| **[questo profilo](https://github.com/ygpzk)**<br><sub>[ygpzk/ygpzk](https://github.com/ygpzk/ygpzk)</sub> | il README che stai leggendo: si riscrive da solo, con le immagini disegnate nei caratteri del sito | 29 nov 2026 |
+<p>
+  <a href="https://www.albertopecchini.it" title="albertopecchini.it"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-albertopecchini-scuro.svg?v=3af036a3"><img src="immagini/cantiere-albertopecchini-chiaro.svg?v=7491eb96" alt="albertopecchini.it (sito): il portfolio e il sito principale: statico, senza framework, con le pagine generate in build da dati e template." width="49%"></picture></a>
+  <a href="https://pzkko.it" title="pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-pzkko-scuro.svg?v=06bf7018"><img src="immagini/cantiere-pzkko-chiaro.svg?v=69bbda03" alt="pzkko.it (sito): il profilo per svago, fatto come quello di discord e dal vivo: bacheca, progetti, giochi, studio e frontiera." width="49%"></picture></a>
+</p>
+<p>
+  <a href="https://dariodonelli.vercel.app" title="ing. dario donelli"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-donelli-scuro.svg?v=75b3387b"><img src="immagini/cantiere-donelli-chiaro.svg?v=e11c789a" alt="ing. dario donelli (sito): il sito dello studio dell’ing. Dario Donelli: l’archivio di 34 lavori con le tavole e le fotografie, in bianco e nero come la sua targa." width="49%"></picture></a>
+  <a href="https://pzkko.it/direttaos/" title="diretta os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-direttaos-scuro.svg?v=f21a01d5"><img src="immagini/cantiere-direttaos-chiaro.svg?v=a29a2f14" alt="diretta os (programma per windows): la regia delle sovrimpressioni per le dirette: livelli web da 1920 × 1080 accesi da un pannello sul pc." width="49%"></picture></a>
+</p>
+<p>
+  <a href="https://github.com/ygpzk/AP/tree/main/LezioniOS" title="lezioni os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-lezionios-scuro.svg?v=d94f6caf"><img src="immagini/cantiere-lezionios-chiaro.svg?v=d529f80f" alt="lezioni os (programma per windows): registra la lezione, la trascrive mentre va, pulisce la lavagna e la mette in galleria. gira tutto sul pc." width="49%"></picture></a>
+  <a href="https://github.com/ygpzk/AP/tree/main/PostaOS" title="posta os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-postaos-scuro.svg?v=e2ee991a"><img src="immagini/cantiere-postaos-chiaro.svg?v=36e33402" alt="posta os (programma per windows): da appunti disordinati a un’email html autosufficiente, dal terminale." width="49%"></picture></a>
+</p>
+<p>
+  <a href="https://github.com/ygpzk/AP/tree/main/PuliziaOS" title="pulizia os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-puliziaos-scuro.svg?v=b5c36fe6"><img src="immagini/cantiere-puliziaos-chiaro.svg?v=5c5d1b86" alt="pulizia os (programma per windows): esamina la cartella di un progetto e riferisce cosa si può togliere, senza toccare niente." width="49%"></picture></a>
+  <a href="https://github.com/ygpzk/AP/tree/main/MatriciOS" title="matrici os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-matricios-scuro.svg?v=7ec19a19"><img src="immagini/cantiere-matricios-chiaro.svg?v=9c42fd7f" alt="matrici os (programma per windows): un terminale didattico sulle matrici: lezioni ed esercizi in un solo .exe." width="49%"></picture></a>
+</p>
+<p>
+  <a href="https://github.com/ygpzk" title="ygpzk"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-profilo-scuro.svg?v=903e62fa"><img src="immagini/cantiere-profilo-chiaro.svg?v=21cdc6cb" alt="ygpzk (questo profilo): il readme che stai leggendo: si riscrive da solo, con le immagini disegnate in svg nei caratteri dei due siti." width="49%"></picture></a>
+</p>
 <!-- cantiere:fine -->
 
 <br>
@@ -139,45 +186,43 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ i numeri
 
 <!-- numeri:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=7b2e0b9c"><img src="immagini/numeri-chiaro.svg?v=10c832c3" alt="i numeri: 836 commit, 1 giorno di fila, 35 in un giorno solo, 5 repository" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=e9c4b3bd"><img src="immagini/numeri-chiaro.svg?v=69b78e06" alt="i numeri: 860 commit in dodici mesi, 127 giorni di lavoro, 1 giorno di fila, 40 in un giorno solo" width="100%"></picture>
 <!-- numeri:fine -->
 
 <!-- calendario:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=2db08bf6"><img src="immagini/calendario-chiaro.svg?v=dd1ee6b2" alt="il calendario dei commit dell’ultimo anno in assonometria: 836 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=b7e4c829"><img src="immagini/calendario-chiaro.svg?v=ec195751" alt="il calendario dei commit dell’ultimo anno in assonometria: 860 commit" width="100%"></picture>
 <!-- calendario:fine -->
 
 <br>
 
 ## ✦ quando lavoro
 
-<sub>i commit dell’ultimo anno settimana per settimana, da tutti i rami, i giorni in cui lavoro di più, a che ora finiscono i commit (ora italiana) e in quali progetti.</sub>
+<sub>le settimane dell’ultimo anno con la loro media, in che giorno e a che ora finiscono i commit (ora italiana), e su cosa.</sub>
 
 <!-- attivita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=976fe7f1"><img src="immagini/attivita-chiaro.svg?v=f888fd83" alt="quando lavoro: 836 commit nell’ultimo anno, settimana per settimana, per giorno e per ora" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=002277b2"><img src="immagini/attivita-chiaro.svg?v=f5a3c79b" alt="quando lavoro: 860 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
 <!-- attivita:fine -->
 
 <br>
 
 ## ✦ con cosa lavoro
 
-<!-- nelle URL le virgole si scrivono %2C: GitHub taglia lo srcset del tema scuro alla prima virgola -->
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Chtml%2Ccss%2Cnodejs%2Cvite%2Ctailwind%2Creact%2Cthreejs%2Ccs%2Cpy%2Cpowershell%2Cvercel%2Ccloudflare%2Cgithubactions%2Cgit%2Cvscode%2Cfigma&theme=dark&perline=9">
-    <img src="https://skillicons.dev/icons?i=js%2Cts%2Chtml%2Ccss%2Cnodejs%2Cvite%2Ctailwind%2Creact%2Cthreejs%2Ccs%2Cpy%2Cpowershell%2Cvercel%2Ccloudflare%2Cgithubactions%2Cgit%2Cvscode%2Cfigma&theme=light&perline=9" alt="javascript, typescript, html, css, node.js, vite, tailwind css, react, three.js, c#, python, powershell, vercel, cloudflare, github actions, git, vs code, figma" width="100%">
-  </picture>
-</p>
+<sub>gli stessi strumenti di pzkko.it, con gli stessi nomi e le stesse icone: se lì cambia una voce, qui cambia da sola.</sub>
 
-<sub>e poi claude code, sharp, ffmpeg, whisper, puppeteer, playwright, resend, lanyard, lighthouse e un server di casa dietro tailscale funnel.</sub>
+<!-- strumenti:inizio -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/strumenti-scuro.svg?v=06f49a72"><img src="immagini/strumenti-chiaro.svg?v=d27b3571" alt="gli strumenti: html, css, javascript, typescript, react, next.js, astro, svelte, tailwind css, gsap, node.js, bun, vite, c#, rust, python, powershell, three.js, babylon.js, webgpu, webassembly, claude code, ollama, autocad, cadwork, archicad, qgis, cloudcompare, agisoft metashape, pregeo e docfa, blender, figma, illustrator, indesign, photoshop, davinci resolve, ffmpeg, obs studio, docker, postgresql, vercel, git" width="100%"></picture>
+<!-- strumenti:fine -->
+
+<sub>e poi sharp, whisper, puppeteer, playwright, resend, lanyard, lighthouse e un server di casa dietro tailscale funnel.</sub>
 
 <br>
 
 ## ✦ pzkko, per svago
 
-<sub>il mio profilo discord, dal vivo: lo stato, cosa sto ascoltando o giocando, i badge e i collegamenti, nei colori del mio tema. si rifà da solo col resto del profilo; i cristalli verdi sono il mio effetto del profilo, ridisegnato a mano.</sub>
+<sub>la scheda di pzkko com’è su pzkko.it: il cartello dei lavori in corso, il tema giallo e rosso, il nome in pricedown. lo stato arriva da discord, tutto il resto dal sito; si rifà da sola col resto del profilo.</sub>
 
 <!-- pzkko:inizio -->
-<a href="https://pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@d1f10bbe28fe/immagini/discord-scuro.svg"><img src="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@d1f10bbe28fe/immagini/discord-chiaro.svg" alt="pzkko su discord, dal vivo: online" width="100%"></picture></a>
+<a href="https://pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/pzkko-scuro.svg"><img src="immagini/pzkko-chiaro.svg" alt="pzkko, dal suo sito e da discord: online" width="100%"></picture></a>
 <!-- pzkko:fine -->
 
 <br>

@@ -190,108 +190,10 @@ export function tasto(nome, testo, { pieno = false, piccolo = false } = {}) {
   return doc(W, H, testo, tp.defs(), '', `${fondo}${t.svg}${freccia}`)
 }
 
-// ── I numeri ────────────────────────────────────────────────────────────────
-
-// i linguaggi: un colore fisso per linguaggio (mai per posizione), validato con
-// lo script della skill dataviz sui due fondi; il resto va in «altro», grigio
-const LINGUE = {
-  chiaro: { JavaScript: '#007acc', HTML: '#c4532d', CSS: '#7a5cc2', TypeScript: '#b07a12', altro: '#c9c5bb' },
-  scuro: { JavaScript: '#2a8ad0', HTML: '#cc6440', CSS: '#8f78d6', TypeScript: '#b8892a', altro: '#3a3a38' },
-}
+// ── Le date ────────────────────────────────────────────────────────────────
 
 const it = (n) => n.toLocaleString('it-IT')
 export const giorno = (iso) => {
   const [y, m, d] = iso.split('-').map(Number)
   return `${d}.${m}.${y}`
-}
-
-/**
- * La scheda dei numeri: quattro cifre grandi in Fraunces, gli ultimi 30 giorni
- * a barre e i linguaggi in una barra sola. `n` arriva da genera.mjs.
- */
-export function numeri(nome, n) {
-  const c = TEMI[nome]
-  const tp = tipografo('n')
-  const W = 1200
-  const H = 668
-  const L = 64
-  const R = W - 64
-  const out = []
-
-  out.push(tp.riga('mono', 'i numeri · ultimi 12 mesi', 15, { x: L, y: 72, fill: c.muted }).svg)
-  out.push(tp.riga('mono', `aggiornati al ${giorno(n.oggi)}`, 15, { x: R, y: 72, anchor: 'end', fill: c.muted }).svg)
-  out.push(`<path d="M${L} 98H${R}" stroke="${c.line}"/>`)
-
-  const col = (R - L) / 4
-  n.cifre.forEach((s, i) => {
-    const x = L + i * col
-    const v = tp.riga('serif', s.valore, 104, { x, y: 222, tracking: -0.03, fill: s.accento ? c.accent : c.fg })
-    out.push(`<g class="su" style="--i:${i}">${v.svg}${tp.riga('sans', s.etichetta, 20, { x: x + 2, y: 266, fill: c.fg }).svg}${tp.riga('mono', s.nota, 14, { x: x + 2, y: 294, fill: c.muted }).svg}</g>`)
-    if (i) out.push(`<path d="M${x - 24} 140V300" stroke="${c.line}"/>`)
-  })
-
-  // ── gli ultimi 30 giorni ──
-  const top = 360
-  const base = 486
-  out.push(tp.riga('mono', 'gli ultimi 30 giorni', 15, { x: L, y: top - 18, fill: c.muted }).svg)
-  const giorni = n.trenta
-  const gap = 6
-  const bw = (R - L - gap * (giorni.length - 1)) / giorni.length
-  const max = Math.max(1, ...giorni.map((d) => d.n))
-  const hmax = base - top - 24
-  giorni.forEach((d, i) => {
-    const x = +(L + i * (bw + gap)).toFixed(1)
-    const oggi = i === giorni.length - 1
-    if (!d.n) {
-      out.push(`<rect x="${x}" y="${base - 3}" width="${bw.toFixed(1)}" height="3" rx="1.5" fill="${c.line}"/>`)
-      return
-    }
-    const h = Math.max(6, (d.n / max) * hmax)
-    // la barra: angoli tondi di 4px in cima, piatta sulla linea di base
-    const y = base - h
-    const r = Math.min(4, bw / 2)
-    const fill = oggi ? c.accentDeep : c.accent
-    out.push(`<path class="bar" style="--i:${i}" d="M${x} ${base}V${(y + r).toFixed(1)}q0 -${r} ${r} -${r}h${(bw - 2 * r).toFixed(1)}q${r} 0 ${r} ${r}V${base}Z" fill="${fill}"/>`)
-    if (d.n === max || oggi) out.push(tp.riga('mono', String(d.n), 13, { x: x + bw / 2, y: y - 8, anchor: 'middle', fill: c.muted }).svg)
-  })
-  out.push(`<path d="M${L} ${base + 0.5}H${R}" stroke="${c.line}"/>`)
-  out.push(tp.riga('mono', giorno(giorni[0].data), 13, { x: L, y: base + 24, fill: c.muted }).svg)
-  out.push(tp.riga('mono', `oggi, ${giorno(giorni.at(-1).data)}`, 13, { x: R, y: base + 24, anchor: 'end', fill: c.muted }).svg)
-
-  // ── i linguaggi ──
-  const ly = 588
-  const pal = LINGUE[nome]
-  const tot = n.lingue.reduce((s, l) => s + l.byte, 0) || 1
-  const voci = []
-  let altro = 0
-  for (const l of n.lingue) (pal[l.nome] && voci.length < 4 ? voci.push({ ...l, colore: pal[l.nome] }) : (altro += l.byte))
-  if (altro) voci.push({ nome: 'altro', byte: altro, colore: pal.altro })
-  let x = L
-  const lw = R - L
-  // 2px di fondo fra un pezzo e l'altro, come chiede la skill
-  const pezzi = voci.map((v, i) => {
-    const w = Math.max(3, (v.byte / tot) * lw - (i < voci.length - 1 ? 2 : 0))
-    const r = `<rect x="${x.toFixed(1)}" y="${ly}" width="${w.toFixed(1)}" height="14" fill="${v.colore}"/>`
-    x += w + 2
-    return r
-  })
-  out.push(`<clipPath id="lingue-${nome}"><rect x="${L}" y="${ly}" width="${lw}" height="14" rx="7"/></clipPath><g clip-path="url(#lingue-${nome})">${pezzi.join('')}</g>`)
-  out.push(tp.riga('mono', 'i linguaggi, per byte di codice', 15, { x: L, y: ly - 18, fill: c.muted }).svg)
-  let lx = L
-  voci.forEach((v) => {
-    const pct = (v.byte / tot) * 100
-    const label = `${v.nome.toLowerCase()} ${pct < 1 ? '<1' : Math.round(pct)}%`
-    out.push(`<rect x="${lx}" y="${ly + 34}" width="12" height="12" rx="3" fill="${v.colore}"/>`)
-    out.push(tp.riga('mono', label, 14, { x: lx + 20, y: ly + 45, fill: c.fg }).svg)
-    lx += 20 + tp.misura('mono', label, 14) + 30
-  })
-
-  const style = `
-    .su{animation:su 1s ${EASE} backwards;animation-delay:calc(var(--i) * 90ms)}
-    .bar{transform-box:fill-box;transform-origin:50% 100%;animation:bar .9s ${EASE} backwards;animation-delay:calc(400ms + var(--i) * 22ms)}
-    @keyframes su{from{opacity:0;transform:translateY(18px)}}
-    @keyframes bar{from{transform:scaleY(0)}}
-    @media (prefers-reduced-motion:reduce){.su,.bar{animation:none}}`
-  const body = `<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="28" fill="${c.bg}" stroke="${c.line}"/>${out.join('')}`
-  return doc(W, H, `i numeri di ygpzk: ${n.cifre.map((s) => `${s.valore} ${s.etichetta}`).join(', ')}`, tp.defs(), style, body)
 }
