@@ -186,11 +186,11 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ i numeri
 
 <!-- numeri:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=e9c4b3bd"><img src="immagini/numeri-chiaro.svg?v=69b78e06" alt="i numeri: 860 commit in dodici mesi, 127 giorni di lavoro, 1 giorno di fila, 40 in un giorno solo" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=3f797b05"><img src="immagini/numeri-chiaro.svg?v=5fbc7016" alt="i numeri: 836 commit in dodici mesi, 127 giorni di lavoro, 1 giorno di fila, 35 in un giorno solo" width="100%"></picture>
 <!-- numeri:fine -->
 
 <!-- calendario:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=b7e4c829"><img src="immagini/calendario-chiaro.svg?v=ec195751" alt="il calendario dei commit dell’ultimo anno in assonometria: 860 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=2db08bf6"><img src="immagini/calendario-chiaro.svg?v=dd1ee6b2" alt="il calendario dei commit dell’ultimo anno in assonometria: 836 commit" width="100%"></picture>
 <!-- calendario:fine -->
 
 <br>
@@ -200,7 +200,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>le settimane dell’ultimo anno con la loro media, in che giorno e a che ora finiscono i commit (ora italiana), e su cosa.</sub>
 
 <!-- attivita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=002277b2"><img src="immagini/attivita-chiaro.svg?v=f5a3c79b" alt="quando lavoro: 860 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=68e13b6c"><img src="immagini/attivita-chiaro.svg?v=3e3aef16" alt="quando lavoro: 836 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
 <!-- attivita:fine -->
 
 <br>
@@ -222,7 +222,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>la scheda di pzkko com’è su pzkko.it: il cartello dei lavori in corso, il tema giallo e rosso, il nome in pricedown. lo stato arriva da discord, tutto il resto dal sito; si rifà da sola col resto del profilo.</sub>
 
 <!-- pzkko:inizio -->
-<a href="https://pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/pzkko-scuro.svg"><img src="immagini/pzkko-chiaro.svg" alt="pzkko, dal suo sito e da discord: online" width="100%"></picture></a>
+<a href="https://pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@8d1e8dd02de7/immagini/pzkko-scuro.svg"><img src="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@8d1e8dd02de7/immagini/pzkko-chiaro.svg" alt="pzkko, dal suo sito e da discord: online" width="100%"></picture></a>
 <!-- pzkko:fine -->
 
 <br>
