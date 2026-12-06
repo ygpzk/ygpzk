@@ -68,7 +68,21 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>i tre commit più recenti, da tutti i repository e da tutti i rami; un commit portato su due rami conta una volta. ogni testata porta al commit; sotto si aprono i file: <code>!</code> modificato · <code>+</code> aggiunto · <code>−</code> rimosso.</sub>
 
 <!-- commit:inizio -->
-<a href="https://github.com/ygpzk/AP/commit/220320f49776f4263a931f33fac3f5d05ad0a2d8"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-1-scuro.svg?v=95eb30b4"><img src="immagini/commit-1-chiaro.svg?v=72697621" alt="novità in pzkko.it: le dieci app del profilo diventano oggetti veri, coi pezzi comuni del banco" width="100%"></picture></a>
+<a href="https://github.com/ygpzk/AP/commit/2f7ae77b44e5b29e847160b2ab9525dad0a853a0"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-1-scuro.svg?v=9ea1dc36"><img src="immagini/commit-1-chiaro.svg?v=9ea77aec" alt="novità in pzkko.it: il profilo segue i nuovi dati di Discord (Giugnoh, stelle, nove badge)" width="100%"></picture></a>
+
+<details><summary><b>i file</b> · 2 modificati</summary>
+
+```diff
+@@ pzkko.it/public/ @@
+! assets/config.js  +13 −8
+! index.html  +3 −3
+```
+
+</details>
+
+<br>
+
+<a href="https://github.com/ygpzk/AP/commit/220320f49776f4263a931f33fac3f5d05ad0a2d8"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-2-scuro.svg?v=6a36c732"><img src="immagini/commit-2-chiaro.svg?v=5499ef14" alt="novità in pzkko.it: le dieci app del profilo diventano oggetti veri, coi pezzi comuni del banco" width="100%"></picture></a>
 
 <details><summary><b>i file</b> · 94 modificati</summary>
 
@@ -94,7 +108,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 
 <br>
 
-<a href="https://github.com/ygpzk/AP/commit/0aeee7661023669d2840edfb364201a6254bad92"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-2-scuro.svg?v=019ded8a"><img src="immagini/commit-2-chiaro.svg?v=c5daf3a8" alt="novità in pzkko.it: la pagina di Diretta OS dice il vero e il tasto scarica la 1.0.2 dalla release" width="100%"></picture></a>
+<a href="https://github.com/ygpzk/AP/commit/0aeee7661023669d2840edfb364201a6254bad92"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-3-scuro.svg?v=57f7d47c"><img src="immagini/commit-3-chiaro.svg?v=4c974701" alt="novità in pzkko.it: la pagina di Diretta OS dice il vero e il tasto scarica la 1.0.2 dalla release" width="100%"></picture></a>
 
 <details><summary><b>i file</b> · 12 modificati</summary>
 
@@ -107,32 +121,6 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ```
 
 </details>
-
-<br>
-
-<a href="https://github.com/ygpzk/AP/commit/9b91d5b3536fbab689359e92541f1075a7da655f"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-3-scuro.svg?v=1eeeee23"><img src="immagini/commit-3-chiaro.svg?v=fa0b84cf" alt="novità in direttaos: 1.0.2, il setup solo con i file pubblici, Camo dai suoi file, le cornici, DedSec, i volantini, le bandiere e i suoni" width="100%"></picture></a>
-
-<details><summary><b>i file</b> · 58 modificati + 471 aggiunti − 3 rimossi</summary>
-
-```diff
-@@ DirettaOS/ @@
-! ./  (13 file modificati)
-! installer/build.ps1  +73 −21
-! installer/src/  (5 file modificati)
-! modelli/persone/LEGGIMI.md  +8 −13
-! pubblico/  (25 file modificati)
-! pubblico/scene/dove/  (6 file modificati)
-! pubblico/scene/prova.html  +2 −1
-! pubblico/scene/sito/sito.js  +3 −1
-! pubblico/via/pixel.js  +13 −3
-! pubblico/via/prova.html  +22 −2
-! pubblico/via/scritta.js  +216 −103
-! strumenti/cornice-gif.mjs  +10 −4
-! strumenti/giugnoh-gif.mjs  +34 −8
-# … e altre 18 righe come queste
-```
-
-</details>
 <!-- commit:fine -->
 
 <br>
@@ -140,10 +128,11 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ le novità
 
 <!-- novita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=63377a31"><img src="immagini/settimana-chiaro.svg?v=d69d3e18" alt="gli ultimi 7 giorni: 14 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=dc7f229d"><img src="immagini/settimana-chiaro.svg?v=f5f464a5" alt="gli ultimi 7 giorni: 7 commit" width="100%"></picture>
 
 **5 dic**
 
+- `pzkko.it` il profilo segue i nuovi dati di Discord (Giugnoh, stelle, nove badge) · [`2f7ae77`](https://github.com/ygpzk/AP/commit/2f7ae77b44e5b29e847160b2ab9525dad0a853a0)
 - `pzkko.it` le dieci app del profilo diventano oggetti veri, coi pezzi comuni del banco · [`220320f`](https://github.com/ygpzk/AP/commit/220320f49776f4263a931f33fac3f5d05ad0a2d8)
 - `pzkko.it` la pagina di Diretta OS dice il vero e il tasto scarica la 1.0.2 dalla release · [`0aeee76`](https://github.com/ygpzk/AP/commit/0aeee7661023669d2840edfb364201a6254bad92)
 - `direttaos` 1.0.2, il setup solo con i file pubblici, Camo dai suoi file, le cornici, DedSec, i volantini, le bandiere e i suoni · [`9b91d5b`](https://github.com/ygpzk/AP/commit/9b91d5b3536fbab689359e92541f1075a7da655f)
@@ -157,7 +146,6 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 
 - `pzkko.it` le vignette dello Studio rifatte, con le immagini di ogni esperimento · [`a41db6d`](https://github.com/ygpzk/AP/commit/a41db6dc16d53d6ac92efa0996cb761d32a5c99c)
 - `pzkko.it` portafoglio nuovo e voti del podcast sul server, anche a mezze stelle · [`776b9c9`](https://github.com/ygpzk/AP/commit/776b9c9f6ae21f5bcd3cdc547b5e1e14f699b0bb)
-- `pzkko.it` catture vere per tutte le schede, community e chat rifatte · [`9917b0d`](https://github.com/ygpzk/AP/commit/9917b0d1f90602b524b0990ee659dd72ebdaa3db)
 <!-- novita:fine -->
 
 <br>
@@ -191,11 +179,11 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ i numeri
 
 <!-- numeri:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=53fabac6"><img src="immagini/numeri-chiaro.svg?v=ba101659" alt="i numeri: 833 commit in dodici mesi, 128 giorni di lavoro, 1 giorno di fila, 35 in un giorno solo" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=c47e2a68"><img src="immagini/numeri-chiaro.svg?v=d084fd60" alt="i numeri: 834 commit in dodici mesi, 128 giorni di lavoro, 1 giorno di fila, 35 in un giorno solo" width="100%"></picture>
 <!-- numeri:fine -->
 
 <!-- calendario:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=d4e5b9ac"><img src="immagini/calendario-chiaro.svg?v=b279f861" alt="il calendario dei commit dell’ultimo anno in assonometria: 833 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=f77aec19"><img src="immagini/calendario-chiaro.svg?v=8c4dfe6f" alt="il calendario dei commit dell’ultimo anno in assonometria: 834 commit" width="100%"></picture>
 <!-- calendario:fine -->
 
 <br>
@@ -205,7 +193,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>le settimane dell’ultimo anno con la loro media, in che giorno e a che ora finiscono i commit (ora italiana), e su cosa.</sub>
 
 <!-- attivita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=13177c7b"><img src="immagini/attivita-chiaro.svg?v=76aa1c11" alt="quando lavoro: 833 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=cee65052"><img src="immagini/attivita-chiaro.svg?v=3eacc08d" alt="quando lavoro: 834 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
 <!-- attivita:fine -->
 
 <br>
@@ -227,14 +215,14 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>la scheda di pzkko com’è su pzkko.it: il cartello dei lavori in corso, il tema giallo e rosso, il nome in pricedown. lo stato arriva da discord, tutto il resto dal sito; si rifà da sola col resto del profilo.</sub>
 
 <!-- pzkko:inizio -->
-<a href="https://pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@974d8282e903/immagini/pzkko-scuro.svg"><img src="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@974d8282e903/immagini/pzkko-chiaro.svg" alt="pzkko, dal suo sito e da discord: online" width="100%"></picture></a>
+<a href="https://pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@0b42794ab7a3/immagini/pzkko-scuro.svg"><img src="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@0b42794ab7a3/immagini/pzkko-chiaro.svg" alt="pzkko, dal suo sito e da discord: idle" width="100%"></picture></a>
 <!-- pzkko:fine -->
 
 <br>
 
 <p align="center">
   <!-- piede:inizio -->
-<sub>ultimo commit letto: <a href="https://github.com/ygpzk/AP/commit/220320f49776f4263a931f33fac3f5d05ad0a2d8"><code>220320f</code></a> del 5 dic 2026, 03:13 · il profilo si rifà da solo, più volte al giorno</sub>
+<sub>ultimo commit letto: <a href="https://github.com/ygpzk/AP/commit/2f7ae77b44e5b29e847160b2ab9525dad0a853a0"><code>2f7ae77</code></a> del 5 dic 2026, 21:10 · il profilo si rifà da solo, più volte al giorno</sub>
 <!-- piede:fine -->
   <br>
   <sub>fatto a mano da <a href="https://www.albertopecchini.it">Alberto Pecchini</a> · <img src="https://komarev.com/ghpvc/?username=ygpzk&label=visite&color=007acc&style=flat-square" alt="visite" height="16" align="center"></sub>
