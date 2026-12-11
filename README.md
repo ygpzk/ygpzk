@@ -170,7 +170,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
   <a href="https://github.com/ygpzk/AP/tree/main/MatriciOS" title="matrici os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-matricios-scuro.svg?v=7bc3c168"><img src="immagini/cantiere-matricios-chiaro.svg?v=667df35c" alt="matrici os (programma per windows): un terminale didattico sulle matrici: lezioni ed esercizi in un solo .exe." width="49%"></picture></a>
 </p>
 <p>
-  <a href="https://github.com/ygpzk" title="ygpzk"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-profilo-scuro.svg?v=fef85247"><img src="immagini/cantiere-profilo-chiaro.svg?v=3f4587ab" alt="ygpzk (questo profilo): il readme che stai leggendo: si riscrive da solo, con le immagini disegnate in svg nei caratteri dei due siti." width="49%"></picture></a>
+  <a href="https://github.com/ygpzk" title="ygpzk"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-profilo-scuro.svg?v=869a8278"><img src="immagini/cantiere-profilo-chiaro.svg?v=bc3960ab" alt="ygpzk (questo profilo): il readme che stai leggendo: si riscrive da solo, con le immagini disegnate in svg nei caratteri dei due siti." width="49%"></picture></a>
 </p>
 <!-- cantiere:fine -->
 
