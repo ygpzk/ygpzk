@@ -115,7 +115,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ le novità
 
 <!-- novita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=45a4ac2b"><img src="immagini/settimana-chiaro.svg?v=433cd491" alt="gli ultimi 7 giorni: 4 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=b5a16432"><img src="immagini/settimana-chiaro.svg?v=1ea54b3d" alt="gli ultimi 7 giorni: 4 commit" width="100%"></picture>
 
 **13 dic**
 
@@ -144,20 +144,20 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 
 <!-- cantiere:inizio -->
 <p>
-  <a href="https://www.albertopecchini.it" title="albertopecchini.it"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-albertopecchini-scuro.svg?v=01e65d77"><img src="immagini/cantiere-albertopecchini-chiaro.svg?v=76a8694f" alt="albertopecchini.it (sito): il portfolio e il sito principale: statico, senza framework, con le pagine generate in build da dati e template." width="49%"></picture></a>
-  <a href="https://pzkko.it" title="pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-pzkko-scuro.svg?v=f4e84b20"><img src="immagini/cantiere-pzkko-chiaro.svg?v=f1017b09" alt="pzkko.it (sito): il profilo per svago, fatto come quello di discord e dal vivo: bacheca, progetti, giochi, studio e frontiera." width="49%"></picture></a>
+  <a href="https://www.albertopecchini.it" title="albertopecchini.it"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-albertopecchini-scuro.svg?v=1453b880"><img src="immagini/cantiere-albertopecchini-chiaro.svg?v=071554ac" alt="albertopecchini.it (sito): il portfolio e il sito principale: statico, senza framework, con le pagine generate in build da dati e template." width="49%"></picture></a>
+  <a href="https://pzkko.it" title="pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-pzkko-scuro.svg?v=7613221c"><img src="immagini/cantiere-pzkko-chiaro.svg?v=82e1fc83" alt="pzkko.it (sito): il profilo per svago, fatto come quello di discord e dal vivo: bacheca, progetti, giochi, studio e frontiera." width="49%"></picture></a>
 </p>
 <p>
   <a href="https://dariodonelli.vercel.app" title="ing. dario donelli"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-donelli-scuro.svg?v=75b3387b"><img src="immagini/cantiere-donelli-chiaro.svg?v=e11c789a" alt="ing. dario donelli (sito): il sito dello studio dell’ing. Dario Donelli: l’archivio di 34 lavori con le tavole e le fotografie, in bianco e nero come la sua targa." width="49%"></picture></a>
-  <a href="https://pzkko.it/direttaos/" title="diretta os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-direttaos-scuro.svg?v=487e3341"><img src="immagini/cantiere-direttaos-chiaro.svg?v=dd138e50" alt="diretta os (programma per windows): la regia delle sovrimpressioni per le dirette: livelli web da 1920 × 1080 accesi da un pannello sul pc." width="49%"></picture></a>
+  <a href="https://pzkko.it/direttaos/" title="diretta os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-direttaos-scuro.svg?v=52de3d94"><img src="immagini/cantiere-direttaos-chiaro.svg?v=51e0d7ca" alt="diretta os (programma per windows): la regia delle sovrimpressioni per le dirette: livelli web da 1920 × 1080 accesi da un pannello sul pc." width="49%"></picture></a>
 </p>
 <p>
-  <a href="https://github.com/ygpzk/AP/tree/main/LezioniOS" title="lezioni os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-lezionios-scuro.svg?v=2eed265c"><img src="immagini/cantiere-lezionios-chiaro.svg?v=dc87342f" alt="lezioni os (programma per windows): registra la lezione, la trascrive mentre va, pulisce la lavagna e la mette in galleria. gira tutto sul pc." width="49%"></picture></a>
-  <a href="https://github.com/ygpzk/AP/tree/main/PostaOS" title="posta os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-postaos-scuro.svg?v=65302185"><img src="immagini/cantiere-postaos-chiaro.svg?v=2a080e7a" alt="posta os (programma per windows): da appunti disordinati a un’email html autosufficiente, dal terminale." width="49%"></picture></a>
+  <a href="https://github.com/ygpzk/AP/tree/main/LezioniOS" title="lezioni os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-lezionios-scuro.svg?v=26cdc42a"><img src="immagini/cantiere-lezionios-chiaro.svg?v=e6fe6c9d" alt="lezioni os (programma per windows): registra la lezione, la trascrive mentre va, pulisce la lavagna e la mette in galleria. gira tutto sul pc." width="49%"></picture></a>
+  <a href="https://github.com/ygpzk/AP/tree/main/PostaOS" title="posta os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-postaos-scuro.svg?v=0252c552"><img src="immagini/cantiere-postaos-chiaro.svg?v=0f7166f0" alt="posta os (programma per windows): da appunti disordinati a un’email html autosufficiente, dal terminale." width="49%"></picture></a>
 </p>
 <p>
-  <a href="https://github.com/ygpzk/AP/tree/main/PuliziaOS" title="pulizia os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-puliziaos-scuro.svg?v=ddb9afdf"><img src="immagini/cantiere-puliziaos-chiaro.svg?v=6c8793b7" alt="pulizia os (programma per windows): esamina la cartella di un progetto e riferisce cosa si può togliere, senza toccare niente." width="49%"></picture></a>
-  <a href="https://github.com/ygpzk/AP/tree/main/MatriciOS" title="matrici os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-matricios-scuro.svg?v=9b125c12"><img src="immagini/cantiere-matricios-chiaro.svg?v=149f3b3b" alt="matrici os (programma per windows): un terminale didattico sulle matrici: lezioni ed esercizi in un solo .exe." width="49%"></picture></a>
+  <a href="https://github.com/ygpzk/AP/tree/main/PuliziaOS" title="pulizia os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-puliziaos-scuro.svg?v=987f13ef"><img src="immagini/cantiere-puliziaos-chiaro.svg?v=9f6787e2" alt="pulizia os (programma per windows): esamina la cartella di un progetto e riferisce cosa si può togliere, senza toccare niente." width="49%"></picture></a>
+  <a href="https://github.com/ygpzk/AP/tree/main/MatriciOS" title="matrici os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-matricios-scuro.svg?v=c763fc47"><img src="immagini/cantiere-matricios-chiaro.svg?v=8881b619" alt="matrici os (programma per windows): un terminale didattico sulle matrici: lezioni ed esercizi in un solo .exe." width="49%"></picture></a>
 </p>
 <p>
   <a href="https://github.com/ygpzk" title="ygpzk"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-profilo-scuro.svg?v=2eea9e73"><img src="immagini/cantiere-profilo-chiaro.svg?v=3b7da480" alt="ygpzk (questo profilo): il readme che stai leggendo: si riscrive da solo, con le immagini disegnate in svg nei caratteri dei due siti." width="49%"></picture></a>
@@ -169,11 +169,11 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ i numeri
 
 <!-- numeri:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=bff728ed"><img src="immagini/numeri-chiaro.svg?v=b0748e7b" alt="i numeri: 838 commit in dodici mesi, 129 giorni di lavoro, 1 giorno di fila, 35 in un giorno solo" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=e5ecd3bf"><img src="immagini/numeri-chiaro.svg?v=0e2d398c" alt="i numeri: 838 commit in dodici mesi, 129 giorni di lavoro, 1 giorno di fila, 35 in un giorno solo" width="100%"></picture>
 <!-- numeri:fine -->
 
 <!-- calendario:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=9c969625"><img src="immagini/calendario-chiaro.svg?v=981075b2" alt="il calendario dei commit dell’ultimo anno in assonometria: 838 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=b2c9e138"><img src="immagini/calendario-chiaro.svg?v=0a866644" alt="il calendario dei commit dell’ultimo anno in assonometria: 838 commit" width="100%"></picture>
 <!-- calendario:fine -->
 
 <br>
@@ -183,7 +183,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>le settimane dell’ultimo anno con la loro media, in che giorno e a che ora finiscono i commit (ora italiana), e su cosa.</sub>
 
 <!-- attivita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=03dbd223"><img src="immagini/attivita-chiaro.svg?v=276141fc" alt="quando lavoro: 838 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=8126ad70"><img src="immagini/attivita-chiaro.svg?v=29bbbaac" alt="quando lavoro: 838 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
 <!-- attivita:fine -->
 
 <br>
@@ -205,7 +205,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>la scheda di pzkko com’è su pzkko.it: il cartello dei lavori in corso, il tema giallo e rosso, il nome in pricedown. lo stato arriva da discord, tutto il resto dal sito; si rifà da sola col resto del profilo.</sub>
 
 <!-- pzkko:inizio -->
-<a href="https://pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@f78c27f696bd/immagini/pzkko-scuro.svg"><img src="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@f78c27f696bd/immagini/pzkko-chiaro.svg" alt="pzkko, dal suo sito e da discord: online" width="100%"></picture></a>
+<a href="https://pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@a5c62b3616c4/immagini/pzkko-scuro.svg"><img src="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@a5c62b3616c4/immagini/pzkko-chiaro.svg" alt="pzkko, dal suo sito e da discord: offline" width="100%"></picture></a>
 <!-- pzkko:fine -->
 
 <br>
