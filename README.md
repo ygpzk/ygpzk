@@ -115,7 +115,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ le novità
 
 <!-- novita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=b5a16432"><img src="immagini/settimana-chiaro.svg?v=1ea54b3d" alt="gli ultimi 7 giorni: 4 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=e8a98777"><img src="immagini/settimana-chiaro.svg?v=1653d36f" alt="gli ultimi 7 giorni: 4 commit" width="100%"></picture>
 
 **13 dic**
 
@@ -160,7 +160,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
   <a href="https://github.com/ygpzk/AP/tree/main/MatriciOS" title="matrici os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-matricios-scuro.svg?v=c763fc47"><img src="immagini/cantiere-matricios-chiaro.svg?v=8881b619" alt="matrici os (programma per windows): un terminale didattico sulle matrici: lezioni ed esercizi in un solo .exe." width="49%"></picture></a>
 </p>
 <p>
-  <a href="https://github.com/ygpzk" title="ygpzk"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-profilo-scuro.svg?v=2eea9e73"><img src="immagini/cantiere-profilo-chiaro.svg?v=3b7da480" alt="ygpzk (questo profilo): il readme che stai leggendo: si riscrive da solo, con le immagini disegnate in svg nei caratteri dei due siti." width="49%"></picture></a>
+  <a href="https://github.com/ygpzk" title="ygpzk"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-profilo-scuro.svg?v=8cec4f5f"><img src="immagini/cantiere-profilo-chiaro.svg?v=eabb8e69" alt="ygpzk (questo profilo): il readme che stai leggendo: si riscrive da solo, con le immagini disegnate in svg nei caratteri dei due siti." width="49%"></picture></a>
 </p>
 <!-- cantiere:fine -->
 
@@ -169,11 +169,11 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ i numeri
 
 <!-- numeri:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=e5ecd3bf"><img src="immagini/numeri-chiaro.svg?v=0e2d398c" alt="i numeri: 838 commit in dodici mesi, 129 giorni di lavoro, 1 giorno di fila, 35 in un giorno solo" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=23d08bad"><img src="immagini/numeri-chiaro.svg?v=31170dee" alt="i numeri: 838 commit in dodici mesi, 129 giorni di lavoro, 0 giorni di fila, 35 in un giorno solo" width="100%"></picture>
 <!-- numeri:fine -->
 
 <!-- calendario:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=b2c9e138"><img src="immagini/calendario-chiaro.svg?v=0a866644" alt="il calendario dei commit dell’ultimo anno in assonometria: 838 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=76f0bdde"><img src="immagini/calendario-chiaro.svg?v=0512cef3" alt="il calendario dei commit dell’ultimo anno in assonometria: 838 commit" width="100%"></picture>
 <!-- calendario:fine -->
 
 <br>
@@ -183,7 +183,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>le settimane dell’ultimo anno con la loro media, in che giorno e a che ora finiscono i commit (ora italiana), e su cosa.</sub>
 
 <!-- attivita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=8126ad70"><img src="immagini/attivita-chiaro.svg?v=29bbbaac" alt="quando lavoro: 838 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=eb6b7af4"><img src="immagini/attivita-chiaro.svg?v=66ac503b" alt="quando lavoro: 838 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
 <!-- attivita:fine -->
 
 <br>
@@ -205,7 +205,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>la scheda di pzkko com’è su pzkko.it: il cartello dei lavori in corso, il tema giallo e rosso, il nome in pricedown. lo stato arriva da discord, tutto il resto dal sito; si rifà da sola col resto del profilo.</sub>
 
 <!-- pzkko:inizio -->
-<a href="https://pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@a5c62b3616c4/immagini/pzkko-scuro.svg"><img src="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@a5c62b3616c4/immagini/pzkko-chiaro.svg" alt="pzkko, dal suo sito e da discord: offline" width="100%"></picture></a>
+<a href="https://pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@949553cbce08/immagini/pzkko-scuro.svg"><img src="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@949553cbce08/immagini/pzkko-chiaro.svg" alt="pzkko, dal suo sito e da discord: offline" width="100%"></picture></a>
 <!-- pzkko:fine -->
 
 <br>
