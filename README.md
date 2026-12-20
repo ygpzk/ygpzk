@@ -124,7 +124,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ le novità
 
 <!-- novita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=aa41815e"><img src="immagini/settimana-chiaro.svg?v=433281cc" alt="gli ultimi 7 giorni: 31 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=762627b6"><img src="immagini/settimana-chiaro.svg?v=8a0d7268" alt="gli ultimi 7 giorni: 27 commit" width="100%"></picture>
 
 **19 dic**
 
@@ -175,11 +175,11 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ i numeri
 
 <!-- numeri:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=5c9aae26"><img src="immagini/numeri-chiaro.svg?v=b623766e" alt="i numeri: 855 commit in dodici mesi, 132 giorni di lavoro, 1 giorno di fila, 34 in un giorno solo" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=5a3ab8a2"><img src="immagini/numeri-chiaro.svg?v=f6763023" alt="i numeri: 855 commit in dodici mesi, 132 giorni di lavoro, 1 giorno di fila, 34 in un giorno solo" width="100%"></picture>
 <!-- numeri:fine -->
 
 <!-- calendario:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=4a023d12"><img src="immagini/calendario-chiaro.svg?v=b4cbef8d" alt="il calendario dei commit dell’ultimo anno in assonometria: 855 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=b5aeeb24"><img src="immagini/calendario-chiaro.svg?v=7b8008c6" alt="il calendario dei commit dell’ultimo anno in assonometria: 855 commit" width="100%"></picture>
 <!-- calendario:fine -->
 
 <br>
@@ -189,7 +189,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>le settimane dell’ultimo anno con la loro media, in che giorno e a che ora finiscono i commit (ora italiana), e su cosa.</sub>
 
 <!-- attivita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=2fea9b77"><img src="immagini/attivita-chiaro.svg?v=4880b9cc" alt="quando lavoro: 855 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=44a40338"><img src="immagini/attivita-chiaro.svg?v=cf62a095" alt="quando lavoro: 855 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
 <!-- attivita:fine -->
 
 <br>
@@ -211,7 +211,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>la scheda di pzkko com’è su pzkko.it: il cartello dei lavori in corso, il tema giallo e rosso, il nome in pricedown. lo stato arriva da discord, tutto il resto dal sito; si rifà da sola col resto del profilo.</sub>
 
 <!-- pzkko:inizio -->
-<a href="https://pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@9d54d427d813/immagini/pzkko-scuro.svg"><img src="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@9d54d427d813/immagini/pzkko-chiaro.svg" alt="pzkko, dal suo sito e da discord: online" width="100%"></picture></a>
+<a href="https://pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@b70baa972fb7/immagini/pzkko-scuro.svg"><img src="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@b70baa972fb7/immagini/pzkko-chiaro.svg" alt="pzkko, dal suo sito e da discord: online" width="100%"></picture></a>
 <!-- pzkko:fine -->
 
 <br>
