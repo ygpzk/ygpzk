@@ -68,39 +68,41 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>i tre commit più recenti, da tutti i repository e da tutti i rami; un commit portato su due rami conta una volta. ogni testata porta al commit; sotto si aprono i file: <code>!</code> modificato · <code>+</code> aggiunto · <code>−</code> rimosso.</sub>
 
 <!-- commit:inizio -->
-<a href="https://github.com/ygpzk/AP/commit/cdbd1fc20606ff8e2d4e1c5ac2738e2ad1135d0f"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-1-scuro.svg?v=2a5ee643"><img src="immagini/commit-1-chiaro.svg?v=4411e518" alt="manutenzione in tt: followers albertoxpecchini 12292" width="100%"></picture></a>
-
-<details><summary><b>i file</b> · 1 modificato</summary>
-
-```diff
-@@ pzkko.it/public/media/tt/ @@
-! index.json  +28 −28
-```
-
-</details>
-
-<br>
-
-<a href="https://github.com/ygpzk/AP/commit/cc9b909509bb3168b57b5249d14ea1932bdd44ba"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-2-scuro.svg?v=0d9b7136"><img src="immagini/commit-2-chiaro.svg?v=3e25b421" alt="manutenzione in tt: followers albertoxpecchini 12292" width="100%"></picture></a>
-
-<details><summary><b>i file</b> · 1 modificato</summary>
-
-```diff
-@@ pzkko.it/public/media/tt/ @@
-! index.json  +27 −27
-```
-
-</details>
-
-<br>
-
-<a href="https://github.com/ygpzk/AP/commit/1851c9446b528ce9d7b39729bc51d922ec5bd573"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-3-scuro.svg?v=01d76374"><img src="immagini/commit-3-chiaro.svg?v=8cd53067" alt="manutenzione in tt: followers albertoxpecchini 12292" width="100%"></picture></a>
+<a href="https://github.com/ygpzk/AP/commit/9997c3b82b32b3a3b73412859256718f7f283211"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-1-scuro.svg?v=136c6668"><img src="immagini/commit-1-chiaro.svg?v=b339ca14" alt="manutenzione in tt: followers albertoxpecchini 12292" width="100%"></picture></a>
 
 <details><summary><b>i file</b> · 1 modificato</summary>
 
 ```diff
 @@ pzkko.it/public/media/tt/ @@
 ! index.json  +24 −24
+```
+
+</details>
+
+<br>
+
+<a href="https://github.com/ygpzk/AP/commit/b76da0617aa060d90d88865e4c8738a52b652e14"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-2-scuro.svg?v=64298af8"><img src="immagini/commit-2-chiaro.svg?v=f649078f" alt="manutenzione in tt: followers albertoxpecchini 12292" width="100%"></picture></a>
+
+<details><summary><b>i file</b> · 1 modificato</summary>
+
+```diff
+@@ pzkko.it/public/media/tt/ @@
+! index.json  +31 −31
+```
+
+</details>
+
+<br>
+
+<a href="https://github.com/ygpzk/AP/commit/cd7a6bcfcacc3c290194a79cec143d66cff98454"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-3-scuro.svg?v=a100957a"><img src="immagini/commit-3-chiaro.svg?v=218c300a" alt="manutenzione in tt: followers albertoxpecchini 12292" width="100%"></picture></a>
+
+<details><summary><b>i file</b> · 1 modificato + 1 aggiunto − 1 rimosso</summary>
+
+```diff
+@@ pzkko.it/public/media/tt/ @@
+! index.json  +87 −87
++ albertoxpecchini/avatar-a210ff495988.webp
+- albertoxpecchini/avatar-229706631e01.webp
 ```
 
 </details>
@@ -111,7 +113,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ le novità
 
 <!-- novita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=3bda0da9"><img src="immagini/settimana-chiaro.svg?v=5a315ae8" alt="gli ultimi 7 giorni: 43 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=f3fe9375"><img src="immagini/settimana-chiaro.svg?v=cfaf3cd6" alt="gli ultimi 7 giorni: 46 commit" width="100%"></picture>
 
 **20 dic**
 
@@ -159,11 +161,11 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ i numeri
 
 <!-- numeri:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=4b92652a"><img src="immagini/numeri-chiaro.svg?v=cd9e4006" alt="i numeri: 871 commit in dodici mesi, 133 giorni di lavoro, 2 giorni di fila, 34 in un giorno solo" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=d6ed4f2d"><img src="immagini/numeri-chiaro.svg?v=b2fc4c29" alt="i numeri: 874 commit in dodici mesi, 133 giorni di lavoro, 2 giorni di fila, 34 in un giorno solo" width="100%"></picture>
 <!-- numeri:fine -->
 
 <!-- calendario:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=24d3db2f"><img src="immagini/calendario-chiaro.svg?v=3612864c" alt="il calendario dei commit dell’ultimo anno in assonometria: 871 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=8012ec12"><img src="immagini/calendario-chiaro.svg?v=737111fc" alt="il calendario dei commit dell’ultimo anno in assonometria: 874 commit" width="100%"></picture>
 <!-- calendario:fine -->
 
 <br>
@@ -173,7 +175,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>le settimane dell’ultimo anno con la loro media, in che giorno e a che ora finiscono i commit (ora italiana), e su cosa.</sub>
 
 <!-- attivita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=a2a9b94e"><img src="immagini/attivita-chiaro.svg?v=bbd3c444" alt="quando lavoro: 871 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=36ef12ad"><img src="immagini/attivita-chiaro.svg?v=8bc621e3" alt="quando lavoro: 874 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
 <!-- attivita:fine -->
 
 <br>
@@ -195,14 +197,14 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>la scheda di pzkko com’è su pzkko.it: il cartello dei lavori in corso, il tema giallo e rosso, il nome in pricedown. lo stato arriva da discord, tutto il resto dal sito; si rifà da sola col resto del profilo.</sub>
 
 <!-- pzkko:inizio -->
-<a href="https://pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@85d09cb2051a/immagini/pzkko-scuro.svg"><img src="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@85d09cb2051a/immagini/pzkko-chiaro.svg" alt="pzkko, dal suo sito e da discord: online" width="100%"></picture></a>
+<a href="https://pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@85d09cb2051a/immagini/pzkko-scuro.svg"><img src="https://cdn.jsdelivr.net/gh/ygpzk/ygpzk@85d09cb2051a/immagini/pzkko-chiaro.svg" alt="pzkko, dal suo sito e da discord: idle" width="100%"></picture></a>
 <!-- pzkko:fine -->
 
 <br>
 
 <p align="center">
   <!-- piede:inizio -->
-<sub>ultimo commit letto: <a href="https://github.com/ygpzk/AP/commit/cdbd1fc20606ff8e2d4e1c5ac2738e2ad1135d0f"><code>cdbd1fc</code></a> del 20 dic 2026, 19:06 · il profilo si rifà da solo, più volte al giorno</sub>
+<sub>ultimo commit letto: <a href="https://github.com/ygpzk/AP/commit/9997c3b82b32b3a3b73412859256718f7f283211"><code>9997c3b</code></a> del 20 dic 2026, 22:06 · il profilo si rifà da solo, più volte al giorno</sub>
 <!-- piede:fine -->
   <br>
   <sub>fatto a mano da <a href="https://www.albertopecchini.it">Alberto Pecchini</a> · <img src="https://komarev.com/ghpvc/?username=ygpzk&label=visite&color=007acc&style=flat-square" alt="visite" height="16" align="center"></sub>
