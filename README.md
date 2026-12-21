@@ -68,39 +68,39 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>i tre commit più recenti, da tutti i repository e da tutti i rami; un commit portato su due rami conta una volta. ogni testata porta al commit; sotto si aprono i file: <code>!</code> modificato · <code>+</code> aggiunto · <code>−</code> rimosso.</sub>
 
 <!-- commit:inizio -->
-<a href="https://github.com/ygpzk/AP/commit/e460b71cc17ec32e391ed35229bcad2a8ba6f0bb"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-1-scuro.svg?v=d2c991b9"><img src="immagini/commit-1-chiaro.svg?v=665c2ff8" alt="manutenzione in tt: followers albertoxpecchini 12292" width="100%"></picture></a>
+<a href="https://github.com/ygpzk/AP/commit/e5c0f51febb515ba5a05f841d28570a083d14a62"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-1-scuro.svg?v=f8ab1f5b"><img src="immagini/commit-1-chiaro.svg?v=ed2924bc" alt="manutenzione in tt: followers albertoxpecchini 12293" width="100%"></picture></a>
 
 <details><summary><b>i file</b> · 1 modificato</summary>
 
 ```diff
 @@ pzkko.it/public/media/tt/ @@
-! index.json  +84 −84
+! index.json  +24 −20
 ```
 
 </details>
 
 <br>
 
-<a href="https://github.com/ygpzk/AP/commit/ede2b68696184a6224f193c51c8bb55a6231dcca"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-2-scuro.svg?v=eecfefe1"><img src="immagini/commit-2-chiaro.svg?v=378ab070" alt="manutenzione in tt: followers albertoxpecchini 12292" width="100%"></picture></a>
+<a href="https://github.com/ygpzk/AP/commit/2827cd82e0c357fff58f6a031b4b0360796ec4d9"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-2-scuro.svg?v=d990d8ff"><img src="immagini/commit-2-chiaro.svg?v=31f5dfd4" alt="manutenzione in tt: followers albertoxpecchini 12292" width="100%"></picture></a>
 
 <details><summary><b>i file</b> · 1 modificato</summary>
 
 ```diff
 @@ pzkko.it/public/media/tt/ @@
-! index.json  +21 −21
+! index.json  +22 −22
 ```
 
 </details>
 
 <br>
 
-<a href="https://github.com/ygpzk/AP/commit/af4cf6d6dab9491b80cbf95a52466dd762a15449"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-3-scuro.svg?v=908d2b6a"><img src="immagini/commit-3-chiaro.svg?v=7483b0f0" alt="manutenzione in tt: followers albertoxpecchini 12292" width="100%"></picture></a>
+<a href="https://github.com/ygpzk/AP/commit/8b3cbe95d5ddf190fb5b086d9ca4941d4de0609a"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-3-scuro.svg?v=a2dab768"><img src="immagini/commit-3-chiaro.svg?v=e9993618" alt="manutenzione in tt: followers albertoxpecchini 12292" width="100%"></picture></a>
 
 <details><summary><b>i file</b> · 1 modificato</summary>
 
 ```diff
 @@ pzkko.it/public/media/tt/ @@
-! index.json  +27 −27
+! index.json  +17 −17
 ```
 
 </details>
@@ -111,7 +111,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ le novità
 
 <!-- novita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=dc1c0355"><img src="immagini/settimana-chiaro.svg?v=677e3a57" alt="gli ultimi 7 giorni: 50 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=f0abca97"><img src="immagini/settimana-chiaro.svg?v=e39ca162" alt="gli ultimi 7 giorni: 56 commit" width="100%"></picture>
 
 **20 dic**
 
@@ -150,7 +150,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
   <a href="https://github.com/ygpzk/AP/tree/main/MatriciOS" title="matrici os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-matricios-scuro.svg?v=d03eef68"><img src="immagini/cantiere-matricios-chiaro.svg?v=b916bf4e" alt="matrici os (programma per windows): un terminale didattico sulle matrici: lezioni ed esercizi in un solo .exe." width="49%"></picture></a>
 </p>
 <p>
-  <a href="https://github.com/ygpzk" title="ygpzk"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-profilo-scuro.svg?v=5bc51d85"><img src="immagini/cantiere-profilo-chiaro.svg?v=67e2d9d6" alt="ygpzk (questo profilo): il readme che stai leggendo: si riscrive da solo, con le immagini disegnate in svg nei caratteri dei due siti." width="49%"></picture></a>
+  <a href="https://github.com/ygpzk" title="ygpzk"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-profilo-scuro.svg?v=e3d5ba9a"><img src="immagini/cantiere-profilo-chiaro.svg?v=b7ba7a31" alt="ygpzk (questo profilo): il readme che stai leggendo: si riscrive da solo, con le immagini disegnate in svg nei caratteri dei due siti." width="49%"></picture></a>
 </p>
 <!-- cantiere:fine -->
 
@@ -159,11 +159,11 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ i numeri
 
 <!-- numeri:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=b66e0fab"><img src="immagini/numeri-chiaro.svg?v=add5fffc" alt="i numeri: 878 commit in dodici mesi, 134 giorni di lavoro, 3 giorni di fila, 34 in un giorno solo" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=f5e91c4d"><img src="immagini/numeri-chiaro.svg?v=386de76a" alt="i numeri: 884 commit in dodici mesi, 134 giorni di lavoro, 3 giorni di fila, 34 in un giorno solo" width="100%"></picture>
 <!-- numeri:fine -->
 
 <!-- calendario:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=7af6b4c1"><img src="immagini/calendario-chiaro.svg?v=3301ab5b" alt="il calendario dei commit dell’ultimo anno in assonometria: 878 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=94bef973"><img src="immagini/calendario-chiaro.svg?v=adf55f53" alt="il calendario dei commit dell’ultimo anno in assonometria: 884 commit" width="100%"></picture>
 <!-- calendario:fine -->
 
 <br>
@@ -173,7 +173,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>le settimane dell’ultimo anno con la loro media, in che giorno e a che ora finiscono i commit (ora italiana), e su cosa.</sub>
 
 <!-- attivita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=a5ed1f92"><img src="immagini/attivita-chiaro.svg?v=1143d304" alt="quando lavoro: 878 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=f3894462"><img src="immagini/attivita-chiaro.svg?v=55f053d7" alt="quando lavoro: 884 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
 <!-- attivita:fine -->
 
 <br>
@@ -202,7 +202,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 
 <p align="center">
   <!-- piede:inizio -->
-<sub>ultimo commit letto: <a href="https://github.com/ygpzk/AP/commit/e460b71cc17ec32e391ed35229bcad2a8ba6f0bb"><code>e460b71</code></a> del 21 dic 2026, 03:06 · il profilo si rifà da solo, più volte al giorno</sub>
+<sub>ultimo commit letto: <a href="https://github.com/ygpzk/AP/commit/e5c0f51febb515ba5a05f841d28570a083d14a62"><code>e5c0f51</code></a> del 21 dic 2026, 09:06 · il profilo si rifà da solo, più volte al giorno</sub>
 <!-- piede:fine -->
   <br>
   <sub>fatto a mano da <a href="https://www.albertopecchini.it">Alberto Pecchini</a> · <img src="https://komarev.com/ghpvc/?username=ygpzk&label=visite&color=007acc&style=flat-square" alt="visite" height="16" align="center"></sub>
