@@ -68,7 +68,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>i tre commit più recenti, da tutti i repository e da tutti i rami; un commit portato su due rami conta una volta. ogni testata porta al commit; sotto si aprono i file: <code>!</code> modificato · <code>+</code> aggiunto · <code>−</code> rimosso.</sub>
 
 <!-- commit:inizio -->
-<a href="https://github.com/ygpzk/AP/commit/540adea42bce442b7ee2bf92f0fea614e14f6f69"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-1-scuro.svg?v=a5aa331e"><img src="immagini/commit-1-chiaro.svg?v=00921158" alt="manutenzione in ig: followers albertoxpecchini 1635, pzkko 196" width="100%"></picture></a>
+<a href="https://github.com/ygpzk/AP/commit/83adc4e8335706a7d4c11a454ca17bbe263ad9d5"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-1-scuro.svg?v=89d6dffb"><img src="immagini/commit-1-chiaro.svg?v=6c27486a" alt="manutenzione in ig: followers albertoxpecchini 1636, pzkko 196" width="100%"></picture></a>
 
 <details><summary><b>i file</b> · 1 modificato</summary>
 
@@ -81,27 +81,32 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 
 <br>
 
-<a href="https://github.com/ygpzk/AP/commit/b7b08adeab7664e40ea13a31700b412bcbb380ba"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-2-scuro.svg?v=ba830eb5"><img src="immagini/commit-2-chiaro.svg?v=a272bbc1" alt="manutenzione in ig: followers albertoxpecchini 1636, pzkko 196" width="100%"></picture></a>
+<a href="https://github.com/ygpzk/AP/commit/f793c51e6f792b96cd465e771c7cd0bc08d82b71"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-2-scuro.svg?v=cf726d60"><img src="immagini/commit-2-chiaro.svg?v=696c2d61" alt="manutenzione in ig: followers albertoxpecchini 1635, pzkko 196" width="100%"></picture></a>
 
-<details><summary><b>i file</b> · 1 modificato + 1 aggiunto</summary>
+<details><summary><b>i file</b> · 1 modificato</summary>
 
 ```diff
 @@ pzkko.it/public/media/ig/ @@
-! index.json  +14 −4
-+ pzkko/stories/4058718079519794969.mp4
+! index.json  +3 −3
 ```
 
 </details>
 
 <br>
 
-<a href="https://github.com/ygpzk/AP/commit/5e50559034c67b5d823bb07e8ac4095b59960e71"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-3-scuro.svg?v=fdc70787"><img src="immagini/commit-3-chiaro.svg?v=347ef912" alt="manutenzione in tt: followers albertoxpecchini 12289" width="100%"></picture></a>
+<a href="https://github.com/ygpzk/AP/commit/4157250554c0db653874910f9678b3f0ef856289"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-3-scuro.svg?v=8cfd9a25"><img src="immagini/commit-3-chiaro.svg?v=f494cd36" alt="novità in pzkko.it: nel portatile c'e' il sesto dispositivo, con la foto e i sensori" width="100%"></picture></a>
 
-<details><summary><b>i file</b> · 1 modificato</summary>
+> Nuovo id \`pavilion\` nella lista dei dispositivi dell'attività: foto del Pavilion 15 ritagliata a 32×32 come le altre, credito CC BY-SA in fonti-immagini.json. Il widget «adesso» mappa l'icona del portatile; i sensori arrivano dal PC.
+
+<details><summary><b>i file</b> · 4 modificati + 1 aggiunto</summary>
 
 ```diff
-@@ pzkko.it/public/media/tt/ @@
-! index.json  +25 −25
+@@ pzkko.it/ @@
+! activity/fonti-immagini.json  +9 −0
+! activity/formato.mjs  +2 −1
+! public/risorse/adesso-dal-vivo.js  +1 −1
+! public/risorse/icone-messaggi.js  +1 −0
++ public/art/dispositivi/pavilion.png
 ```
 
 </details>
@@ -112,7 +117,11 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ le novità
 
 <!-- novita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=48ead7c7"><img src="immagini/settimana-chiaro.svg?v=a939a655" alt="gli ultimi 7 giorni: 120 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=7f286982"><img src="immagini/settimana-chiaro.svg?v=5748a7f8" alt="gli ultimi 7 giorni: 123 commit" width="100%"></picture>
+
+**24 dic**
+
+- `pzkko.it` nel portatile c'e' il sesto dispositivo, con la foto e i sensori · [`4157250`](https://github.com/ygpzk/AP/commit/4157250554c0db653874910f9678b3f0ef856289)
 
 **21 dic**
 
@@ -126,7 +135,6 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 - `pzkko.it` cartone colorato sotto la canzone con macchie dalla copertina e particelle per brano; copertine piu affidabili con Deezer di riserva, backoff e cache su disco · [`fe4f0ed`](https://github.com/ygpzk/AP/commit/fe4f0eda3f1c68c549ee9c9638d819dd30fa1d86)
 - `pzkko.it` copertine dei brani via ricerca iTunes e animazione del cambio canzone nel cartoncino adesso · [`44c50af`](https://github.com/ygpzk/AP/commit/44c50af4cc00b8966ed7772b2050b0a0d6589ef5)
 - `pzkko.it` Spotify letto dal PC dal titolo della sua finestra, senza Web API ne quota · [`f9194d3`](https://github.com/ygpzk/AP/commit/f9194d3e055f7417ae6cdda63dc0f2d1c4337d6a)
-- `pzkko.it` cartoncino adesso come il mockup con piu effetti · [`8bcfd4f`](https://github.com/ygpzk/AP/commit/8bcfd4f464f362e6f24290e17ff8b085606cc1e6)
 <!-- novita:fine -->
 
 <br>
@@ -160,11 +168,11 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ i numeri
 
 <!-- numeri:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=30a04314"><img src="immagini/numeri-chiaro.svg?v=770793d9" alt="i numeri: 970 commit in dodici mesi, 137 giorni di lavoro, 6 giorni di fila, 37 in un giorno solo" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=42a8551c"><img src="immagini/numeri-chiaro.svg?v=7d5e826a" alt="i numeri: 973 commit in dodici mesi, 137 giorni di lavoro, 6 giorni di fila, 37 in un giorno solo" width="100%"></picture>
 <!-- numeri:fine -->
 
 <!-- calendario:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=37af9495"><img src="immagini/calendario-chiaro.svg?v=e6f4d069" alt="il calendario dei commit dell’ultimo anno in assonometria: 970 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=e5be6d34"><img src="immagini/calendario-chiaro.svg?v=2ed57174" alt="il calendario dei commit dell’ultimo anno in assonometria: 973 commit" width="100%"></picture>
 <!-- calendario:fine -->
 
 <br>
@@ -174,7 +182,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>le settimane dell’ultimo anno con la loro media, in che giorno e a che ora finiscono i commit (ora italiana), e su cosa.</sub>
 
 <!-- attivita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=b3b8cecd"><img src="immagini/attivita-chiaro.svg?v=9d0fa544" alt="quando lavoro: 970 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=0065a59a"><img src="immagini/attivita-chiaro.svg?v=5f2515b3" alt="quando lavoro: 973 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
 <!-- attivita:fine -->
 
 <br>
@@ -203,7 +211,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 
 <p align="center">
   <!-- piede:inizio -->
-<sub>ultimo commit letto: <a href="https://github.com/ygpzk/AP/commit/540adea42bce442b7ee2bf92f0fea614e14f6f69"><code>540adea</code></a> del 24 dic 2026, 00:10 · il profilo si rifà da solo, più volte al giorno</sub>
+<sub>ultimo commit letto: <a href="https://github.com/ygpzk/AP/commit/83adc4e8335706a7d4c11a454ca17bbe263ad9d5"><code>83adc4e</code></a> del 24 dic 2026, 19:10 · il profilo si rifà da solo, più volte al giorno</sub>
 <!-- piede:fine -->
   <br>
   <sub>fatto a mano da <a href="https://www.albertopecchini.it">Alberto Pecchini</a> · <img src="https://komarev.com/ghpvc/?username=ygpzk&label=visite&color=007acc&style=flat-square" alt="visite" height="16" align="center"></sub>
