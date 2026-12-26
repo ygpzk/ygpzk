@@ -68,20 +68,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>i tre commit più recenti, da tutti i repository e da tutti i rami; un commit portato su due rami conta una volta. ogni testata porta al commit; sotto si aprono i file: <code>!</code> modificato · <code>+</code> aggiunto · <code>−</code> rimosso.</sub>
 
 <!-- commit:inizio -->
-<a href="https://github.com/ygpzk/AP/commit/c165827d5ca05dbdeb335cf037cac05e0e1aa83d"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-1-scuro.svg?v=6ba6b0c8"><img src="immagini/commit-1-chiaro.svg?v=fc66e269" alt="manutenzione in ig: followers albertoxpecchini 1636, pzkko 197" width="100%"></picture></a>
-
-<details><summary><b>i file</b> · 1 modificato</summary>
-
-```diff
-@@ pzkko.it/public/media/ig/ @@
-! index.json  +7 −3
-```
-
-</details>
-
-<br>
-
-<a href="https://github.com/ygpzk/AP/commit/f2ecbe1168dcdd23f7c91d45eb650052b5b95473"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-2-scuro.svg?v=ba7d8634"><img src="immagini/commit-2-chiaro.svg?v=20bc6e0c" alt="manutenzione in ig: followers albertoxpecchini 1638, pzkko 197" width="100%"></picture></a>
+<a href="https://github.com/ygpzk/AP/commit/feb4c290bbac7f9b67219dbf8e78975930a556c8"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-1-scuro.svg?v=8bb90126"><img src="immagini/commit-1-chiaro.svg?v=8efd659e" alt="manutenzione in ig: followers albertoxpecchini 1637, pzkko 197" width="100%"></picture></a>
 
 <details><summary><b>i file</b> · 1 modificato</summary>
 
@@ -94,13 +81,26 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 
 <br>
 
-<a href="https://github.com/ygpzk/AP/commit/1e4d926ec15f13825f953c5a68644eed2302809c"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-3-scuro.svg?v=3c2998b7"><img src="immagini/commit-3-chiaro.svg?v=fa0e6d65" alt="manutenzione in ig: followers albertoxpecchini 1637, pzkko 197" width="100%"></picture></a>
+<a href="https://github.com/ygpzk/AP/commit/c165827d5ca05dbdeb335cf037cac05e0e1aa83d"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-2-scuro.svg?v=10aaee02"><img src="immagini/commit-2-chiaro.svg?v=6cca0b12" alt="manutenzione in ig: followers albertoxpecchini 1636, pzkko 197" width="100%"></picture></a>
 
 <details><summary><b>i file</b> · 1 modificato</summary>
 
 ```diff
 @@ pzkko.it/public/media/ig/ @@
-! index.json  +3 −3
+! index.json  +7 −3
+```
+
+</details>
+
+<br>
+
+<a href="https://github.com/ygpzk/AP/commit/f2ecbe1168dcdd23f7c91d45eb650052b5b95473"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-3-scuro.svg?v=b9684c2b"><img src="immagini/commit-3-chiaro.svg?v=c0828e22" alt="manutenzione in ig: followers albertoxpecchini 1638, pzkko 197" width="100%"></picture></a>
+
+<details><summary><b>i file</b> · 1 modificato</summary>
+
+```diff
+@@ pzkko.it/public/media/ig/ @@
+! index.json  +8 −4
 ```
 
 </details>
@@ -111,7 +111,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ le novità
 
 <!-- novita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=90cb8b40"><img src="immagini/settimana-chiaro.svg?v=957321ef" alt="gli ultimi 7 giorni: 124 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=2f2ec1a2"><img src="immagini/settimana-chiaro.svg?v=d4a6e5bb" alt="gli ultimi 7 giorni: 125 commit" width="100%"></picture>
 
 **24 dic**
 
@@ -137,20 +137,20 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 
 <!-- cantiere:inizio -->
 <p>
-  <a href="https://www.albertopecchini.it" title="albertopecchini.it"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-albertopecchini-scuro.svg?v=7dd71e7a"><img src="immagini/cantiere-albertopecchini-chiaro.svg?v=1cfccae1" alt="albertopecchini.it (sito): il portfolio e il sito principale: statico, senza framework, con le pagine generate in build da dati e template." width="49%"></picture></a>
-  <a href="https://pzkko.it" title="pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-pzkko-scuro.svg?v=01fae2ee"><img src="immagini/cantiere-pzkko-chiaro.svg?v=c0f98ff8" alt="pzkko.it (sito): il profilo per svago, fatto come quello di discord e dal vivo: bacheca, progetti, giochi, studio e frontiera." width="49%"></picture></a>
+  <a href="https://www.albertopecchini.it" title="albertopecchini.it"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-albertopecchini-scuro.svg?v=ceba05b0"><img src="immagini/cantiere-albertopecchini-chiaro.svg?v=e8084710" alt="albertopecchini.it (sito): il portfolio e il sito principale: statico, senza framework, con le pagine generate in build da dati e template." width="49%"></picture></a>
+  <a href="https://pzkko.it" title="pzkko.it"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-pzkko-scuro.svg?v=60346571"><img src="immagini/cantiere-pzkko-chiaro.svg?v=eeb64db2" alt="pzkko.it (sito): il profilo per svago, fatto come quello di discord e dal vivo: bacheca, progetti, giochi, studio e frontiera." width="49%"></picture></a>
 </p>
 <p>
   <a href="https://dariodonelli.vercel.app" title="ing. dario donelli"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-donelli-scuro.svg?v=b15f530c"><img src="immagini/cantiere-donelli-chiaro.svg?v=10dd55fd" alt="ing. dario donelli (sito): il sito dello studio dell’ing. Dario Donelli: l’archivio di 34 lavori con le tavole e le fotografie, in bianco e nero come la sua targa." width="49%"></picture></a>
-  <a href="https://pzkko.it/direttaos/" title="diretta os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-direttaos-scuro.svg?v=97566b4b"><img src="immagini/cantiere-direttaos-chiaro.svg?v=db6c8017" alt="diretta os (programma per windows): la regia delle sovrimpressioni per le dirette: livelli web da 1920 × 1080 accesi da un pannello sul pc." width="49%"></picture></a>
+  <a href="https://pzkko.it/direttaos/" title="diretta os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-direttaos-scuro.svg?v=8091d90c"><img src="immagini/cantiere-direttaos-chiaro.svg?v=e53ce484" alt="diretta os (programma per windows): la regia delle sovrimpressioni per le dirette: livelli web da 1920 × 1080 accesi da un pannello sul pc." width="49%"></picture></a>
 </p>
 <p>
-  <a href="https://github.com/ygpzk/AP/tree/main/LezioniOS" title="lezioni os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-lezionios-scuro.svg?v=f1c8fdbb"><img src="immagini/cantiere-lezionios-chiaro.svg?v=e2c07c4e" alt="lezioni os (programma per windows): registra la lezione, la trascrive mentre va, pulisce la lavagna e la mette in galleria. gira tutto sul pc." width="49%"></picture></a>
-  <a href="https://github.com/ygpzk/AP/tree/main/PostaOS" title="posta os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-postaos-scuro.svg?v=8777e739"><img src="immagini/cantiere-postaos-chiaro.svg?v=03727753" alt="posta os (programma per windows): da appunti disordinati a un’email html autosufficiente, dal terminale." width="49%"></picture></a>
+  <a href="https://github.com/ygpzk/AP/tree/main/LezioniOS" title="lezioni os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-lezionios-scuro.svg?v=1e5288e7"><img src="immagini/cantiere-lezionios-chiaro.svg?v=032aab6b" alt="lezioni os (programma per windows): registra la lezione, la trascrive mentre va, pulisce la lavagna e la mette in galleria. gira tutto sul pc." width="49%"></picture></a>
+  <a href="https://github.com/ygpzk/AP/tree/main/PostaOS" title="posta os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-postaos-scuro.svg?v=5a45d60e"><img src="immagini/cantiere-postaos-chiaro.svg?v=8d7cf356" alt="posta os (programma per windows): da appunti disordinati a un’email html autosufficiente, dal terminale." width="49%"></picture></a>
 </p>
 <p>
-  <a href="https://github.com/ygpzk/AP/tree/main/PuliziaOS" title="pulizia os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-puliziaos-scuro.svg?v=a6c02582"><img src="immagini/cantiere-puliziaos-chiaro.svg?v=74481af5" alt="pulizia os (programma per windows): esamina la cartella di un progetto e riferisce cosa si può togliere, senza toccare niente." width="49%"></picture></a>
-  <a href="https://github.com/ygpzk/AP/tree/main/MatriciOS" title="matrici os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-matricios-scuro.svg?v=0bb56e4a"><img src="immagini/cantiere-matricios-chiaro.svg?v=86dda981" alt="matrici os (programma per windows): un terminale didattico sulle matrici: lezioni ed esercizi in un solo .exe." width="49%"></picture></a>
+  <a href="https://github.com/ygpzk/AP/tree/main/PuliziaOS" title="pulizia os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-puliziaos-scuro.svg?v=1be19afa"><img src="immagini/cantiere-puliziaos-chiaro.svg?v=9d5a0cad" alt="pulizia os (programma per windows): esamina la cartella di un progetto e riferisce cosa si può togliere, senza toccare niente." width="49%"></picture></a>
+  <a href="https://github.com/ygpzk/AP/tree/main/MatriciOS" title="matrici os"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-matricios-scuro.svg?v=214f45da"><img src="immagini/cantiere-matricios-chiaro.svg?v=7a6673dd" alt="matrici os (programma per windows): un terminale didattico sulle matrici: lezioni ed esercizi in un solo .exe." width="49%"></picture></a>
 </p>
 <p>
   <a href="https://github.com/ygpzk" title="ygpzk"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/cantiere-profilo-scuro.svg?v=2ad43bc2"><img src="immagini/cantiere-profilo-chiaro.svg?v=c8d91aaa" alt="ygpzk (questo profilo): il readme che stai leggendo: si riscrive da solo, con le immagini disegnate in svg nei caratteri dei due siti." width="49%"></picture></a>
@@ -162,11 +162,11 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ i numeri
 
 <!-- numeri:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=2df3c5d3"><img src="immagini/numeri-chiaro.svg?v=b27d6b5e" alt="i numeri: 980 commit in dodici mesi, 138 giorni di lavoro, 7 giorni di fila, 37 in un giorno solo" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=a6a90d5b"><img src="immagini/numeri-chiaro.svg?v=3abd0997" alt="i numeri: 981 commit in dodici mesi, 139 giorni di lavoro, 8 giorni di fila, 37 in un giorno solo" width="100%"></picture>
 <!-- numeri:fine -->
 
 <!-- calendario:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=f35a39e8"><img src="immagini/calendario-chiaro.svg?v=b7e3d7c5" alt="il calendario dei commit dell’ultimo anno in assonometria: 980 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=12388bba"><img src="immagini/calendario-chiaro.svg?v=acad700e" alt="il calendario dei commit dell’ultimo anno in assonometria: 981 commit" width="100%"></picture>
 <!-- calendario:fine -->
 
 <br>
@@ -176,7 +176,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>le settimane dell’ultimo anno con la loro media, in che giorno e a che ora finiscono i commit (ora italiana), e su cosa.</sub>
 
 <!-- attivita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=87c5e979"><img src="immagini/attivita-chiaro.svg?v=f1447c57" alt="quando lavoro: 980 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=74ebe5ad"><img src="immagini/attivita-chiaro.svg?v=60140183" alt="quando lavoro: 981 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
 <!-- attivita:fine -->
 
 <br>
@@ -205,7 +205,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 
 <p align="center">
   <!-- piede:inizio -->
-<sub>ultimo commit letto: <a href="https://github.com/ygpzk/AP/commit/c165827d5ca05dbdeb335cf037cac05e0e1aa83d"><code>c165827</code></a> del 25 dic 2026, 14:10 · il profilo si rifà da solo, più volte al giorno</sub>
+<sub>ultimo commit letto: <a href="https://github.com/ygpzk/AP/commit/feb4c290bbac7f9b67219dbf8e78975930a556c8"><code>feb4c29</code></a> del 26 dic 2026, 12:10 · il profilo si rifà da solo, più volte al giorno</sub>
 <!-- piede:fine -->
   <br>
   <sub>fatto a mano da <a href="https://www.albertopecchini.it">Alberto Pecchini</a> · <img src="https://komarev.com/ghpvc/?username=ygpzk&label=visite&color=007acc&style=flat-square" alt="visite" height="16" align="center"></sub>
