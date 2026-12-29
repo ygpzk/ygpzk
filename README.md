@@ -68,40 +68,49 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>i tre commit più recenti, da tutti i repository e da tutti i rami; un commit portato su due rami conta una volta. ogni testata porta al commit; sotto si aprono i file: <code>!</code> modificato · <code>+</code> aggiunto · <code>−</code> rimosso.</sub>
 
 <!-- commit:inizio -->
-<a href="https://github.com/ygpzk/AP/commit/728a702df81ced28329582de028175c21ca2e8d0"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-1-scuro.svg?v=e636cc95"><img src="immagini/commit-1-chiaro.svg?v=2e8803fd" alt="manutenzione in ig: followers albertoxpecchini 1633, pzkko 197" width="100%"></picture></a>
+<a href="https://github.com/ygpzk/AP/commit/404dd3237fae472daf1a9c6be716ae2a63de12d1"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-1-scuro.svg?v=a0c4964d"><img src="immagini/commit-1-chiaro.svg?v=0d2ed0c8" alt="manutenzione in ig: followers albertoxpecchini 1632, pzkko 197" width="100%"></picture></a>
 
 <details><summary><b>i file</b> · 1 modificato</summary>
 
 ```diff
 @@ pzkko.it/public/media/ig/ @@
-! index.json  +8 −4
+! index.json  +7 −3
 ```
 
 </details>
 
 <br>
 
-<a href="https://github.com/ygpzk/AP/commit/30c8e9a113da5e4d2ee530a74bcd397110caaaad"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-2-scuro.svg?v=3e27bd56"><img src="immagini/commit-2-chiaro.svg?v=2d7bb074" alt="manutenzione in ig: followers albertoxpecchini 1632, pzkko 197" width="100%"></picture></a>
+<a href="https://github.com/ygpzk/AP/commit/c7e1550eccdcbef809ca736eb9b0ca30b8deeb60"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-2-scuro.svg?v=04862739"><img src="immagini/commit-2-chiaro.svg?v=1862267f" alt="riparazione in pzkko.it: l'iPad ha la foto prodotto e il PC si chiama Victus" width="100%"></picture></a>
 
-<details><summary><b>i file</b> · 1 modificato + 1 aggiunto</summary>
+> L'icona ipad.png e' la foto prodotto Apple dell'iPad 10.2 (2021) Wi-Fi + Cellular Grigio Siderale, ritagliata a 32x32 (credito in fonti-immagini.json). Nel formato attivita il dispositivo desktop si chiama Victus.
+
+<details><summary><b>i file</b> · 3 modificati</summary>
 
 ```diff
-@@ pzkko.it/public/media/ig/ @@
-! index.json  +13 −4
-+ pzkko/stories/4062774649924850176.mp4
+@@ pzkko.it/ @@
+! activity/fonti-immagini.json  +6 −6
+! activity/formato.mjs  +1 −1
+! public/art/dispositivi/ipad.png
 ```
 
 </details>
 
 <br>
 
-<a href="https://github.com/ygpzk/AP/commit/43da060ae116e9982f83f415f0f73872eb2422f4"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-3-scuro.svg?v=17737af7"><img src="immagini/commit-3-chiaro.svg?v=a3b55357" alt="manutenzione in ig: followers albertoxpecchini 1632, pzkko 197" width="100%"></picture></a>
+<a href="https://github.com/ygpzk/AP/commit/588c6482ebf900375f21f1cff3b48162eebde757"><picture><source media="(prefers-color-scheme: dark)" srcset="immagini/commit-3-scuro.svg?v=e5463414"><img src="immagini/commit-3-chiaro.svg?v=f156547e" alt="novità in pzkko.it: nel cartoncino adesso c'e' anche l'iPad, con la foto" width="100%"></picture></a>
 
-<details><summary><b>i file</b> · 1 modificato</summary>
+> Nuovo id ipad-2021 nella lista dei dispositivi dell'attivita: icona dell'iPad 10.2 pollici (2021) ritagliata a 32x32, foto di Piscopro su Wikimedia Commons (CC BY-SA 4.0), credito in fonti-immagini.json. Il widget adesso mappa l'icona del tablet.
+
+<details><summary><b>i file</b> · 4 modificati + 1 aggiunto</summary>
 
 ```diff
-@@ pzkko.it/public/media/ig/ @@
-! index.json  +3 −3
+@@ pzkko.it/ @@
+! activity/fonti-immagini.json  +9 −0
+! activity/formato.mjs  +2 −1
+! public/risorse/adesso-dal-vivo.js  +1 −1
+! public/risorse/icone-messaggi.js  +1 −0
++ public/art/dispositivi/ipad.png
 ```
 
 </details>
@@ -112,7 +121,11 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ le novità
 
 <!-- novita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=654d5604"><img src="immagini/settimana-chiaro.svg?v=078a5e49" alt="gli ultimi 7 giorni: 56 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=94a8fca6"><img src="immagini/settimana-chiaro.svg?v=8e0b3c09" alt="gli ultimi 7 giorni: 65 commit" width="100%"></picture>
+
+**29 dic**
+
+- `pzkko.it` nel cartoncino adesso c'e' anche l'iPad, con la foto · [`588c648`](https://github.com/ygpzk/AP/commit/588c6482ebf900375f21f1cff3b48162eebde757)
 
 **24 dic**
 
@@ -129,7 +142,6 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 
 - `pzkko.it` cartone colorato sotto la canzone con macchie dalla copertina e particelle per brano; copertine piu affidabili con Deezer di riserva, backoff e cache su disco · [`fe4f0ed`](https://github.com/ygpzk/AP/commit/fe4f0eda3f1c68c549ee9c9638d819dd30fa1d86)
 - `pzkko.it` copertine dei brani via ricerca iTunes e animazione del cambio canzone nel cartoncino adesso · [`44c50af`](https://github.com/ygpzk/AP/commit/44c50af4cc00b8966ed7772b2050b0a0d6589ef5)
-- `pzkko.it` Spotify letto dal PC dal titolo della sua finestra, senza Web API ne quota · [`f9194d3`](https://github.com/ygpzk/AP/commit/f9194d3e055f7417ae6cdda63dc0f2d1c4337d6a)
 <!-- novita:fine -->
 
 <br>
@@ -163,11 +175,11 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ i numeri
 
 <!-- numeri:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=a7de0ef6"><img src="immagini/numeri-chiaro.svg?v=3be25f9b" alt="i numeri: 996 commit in dodici mesi, 142 giorni di lavoro, 11 giorni di fila, 37 in un giorno solo" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=d9cfad56"><img src="immagini/numeri-chiaro.svg?v=1b4931b9" alt="i numeri: 1005 commit in dodici mesi, 142 giorni di lavoro, 11 giorni di fila, 37 in un giorno solo" width="100%"></picture>
 <!-- numeri:fine -->
 
 <!-- calendario:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=d8783008"><img src="immagini/calendario-chiaro.svg?v=a37ef949" alt="il calendario dei commit dell’ultimo anno in assonometria: 996 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=ad97515f"><img src="immagini/calendario-chiaro.svg?v=7cbb5016" alt="il calendario dei commit dell’ultimo anno in assonometria: 1005 commit" width="100%"></picture>
 <!-- calendario:fine -->
 
 <br>
@@ -177,7 +189,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>le settimane dell’ultimo anno con la loro media, in che giorno e a che ora finiscono i commit (ora italiana), e su cosa.</sub>
 
 <!-- attivita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=35c516c2"><img src="immagini/attivita-chiaro.svg?v=420b4cbf" alt="quando lavoro: 996 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=e98764bc"><img src="immagini/attivita-chiaro.svg?v=b3df30ed" alt="quando lavoro: 1005 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
 <!-- attivita:fine -->
 
 <br>
@@ -206,7 +218,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 
 <p align="center">
   <!-- piede:inizio -->
-<sub>ultimo commit letto: <a href="https://github.com/ygpzk/AP/commit/728a702df81ced28329582de028175c21ca2e8d0"><code>728a702</code></a> del 29 dic 2026, 13:10 · il profilo si rifà da solo, più volte al giorno</sub>
+<sub>ultimo commit letto: <a href="https://github.com/ygpzk/AP/commit/404dd3237fae472daf1a9c6be716ae2a63de12d1"><code>404dd32</code></a> del 29 dic 2026, 21:40 · il profilo si rifà da solo, più volte al giorno</sub>
 <!-- piede:fine -->
   <br>
   <sub>fatto a mano da <a href="https://www.albertopecchini.it">Alberto Pecchini</a> · <img src="https://komarev.com/ghpvc/?username=ygpzk&label=visite&color=007acc&style=flat-square" alt="visite" height="16" align="center"></sub>
