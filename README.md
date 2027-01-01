@@ -113,7 +113,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ le novità
 
 <!-- novita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=f4f1fd34"><img src="immagini/settimana-chiaro.svg?v=cf2725be" alt="gli ultimi 7 giorni: 37 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/settimana-scuro.svg?v=806f8397"><img src="immagini/settimana-chiaro.svg?v=633a21ee" alt="gli ultimi 7 giorni: 32 commit" width="100%"></picture>
 
 **29 dic**
 
@@ -167,11 +167,11 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 ## ✦ i numeri
 
 <!-- numeri:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=2a4547c6"><img src="immagini/numeri-chiaro.svg?v=31a605bf" alt="i numeri: 1012 commit in dodici mesi, 144 giorni di lavoro, 13 giorni di fila, 37 in un giorno solo" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/numeri-scuro.svg?v=5e4a711f"><img src="immagini/numeri-chiaro.svg?v=ddc6dffc" alt="i numeri: 1012 commit in dodici mesi, 144 giorni di lavoro, 13 giorni di fila, 37 in un giorno solo" width="100%"></picture>
 <!-- numeri:fine -->
 
 <!-- calendario:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=43931b78"><img src="immagini/calendario-chiaro.svg?v=dec60c60" alt="il calendario dei commit dell’ultimo anno in assonometria: 1012 commit" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/calendario-scuro.svg?v=16aaccff"><img src="immagini/calendario-chiaro.svg?v=89cd33a5" alt="il calendario dei commit dell’ultimo anno in assonometria: 1012 commit" width="100%"></picture>
 <!-- calendario:fine -->
 
 <br>
@@ -181,7 +181,7 @@ lo scrivo insieme a [claude code](https://claude.com/claude-code), un commit all
 <sub>le settimane dell’ultimo anno con la loro media, in che giorno e a che ora finiscono i commit (ora italiana), e su cosa.</sub>
 
 <!-- attivita:inizio -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=f97a90aa"><img src="immagini/attivita-chiaro.svg?v=7d6a0eab" alt="quando lavoro: 1012 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="immagini/attivita-scuro.svg?v=0ba47644"><img src="immagini/attivita-chiaro.svg?v=b85413df" alt="quando lavoro: 1012 commit nell’ultimo anno, per settimana, per giorno e ora, per argomento" width="100%"></picture>
 <!-- attivita:fine -->
 
 <br>
